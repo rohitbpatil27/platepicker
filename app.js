@@ -85,24 +85,19 @@
     return filtered.length ? filtered : slotPool;
   }
 
-  function pickDish(slot, forceNew = false) {
+  function pickDish(slot) {
     const pool = getFilteredPool(slot);
     if (!pool.length) return null;
 
-    if (!forceNew && activeFilter === "all") {
-      const d = new Date();
-      const key = `platepicker_${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}_${slot}`;
-      const savedId = localStorage.getItem(key);
-      if (savedId) {
-        const found = pool.find((item) => item.id === savedId);
-        if (found) return found;
-      }
+    if (!recentHistory[slot]) recentHistory[slot] = [];
+    const lastSavedId = localStorage.getItem(`platepicker_last_${slot}`);
+    if (recentHistory[slot].length === 0 && lastSavedId) {
+      recentHistory[slot].push(lastSavedId);
     }
 
-    if (!recentHistory[slot]) recentHistory[slot] = [];
     let candidates = pool.filter((d) => !recentHistory[slot].includes(d.id));
     if (candidates.length === 0) {
-      const lastId = currentDish ? currentDish.id : null;
+      const lastId = currentDish ? currentDish.id : lastSavedId;
       recentHistory[slot] = lastId ? [lastId] : [];
       candidates = pool.filter((d) => d.id !== lastId);
       if (candidates.length === 0) candidates = pool;
@@ -115,9 +110,7 @@
   }
 
   function saveTodayPick(slot, dishId) {
-    const d = new Date();
-    const key = `platepicker_${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}_${slot}`;
-    localStorage.setItem(key, dishId);
+    localStorage.setItem(`platepicker_last_${slot}`, dishId);
   }
 
   function renderSlot(slot, forceNew = false) {
