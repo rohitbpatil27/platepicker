@@ -162,7 +162,9 @@
 
   function applyDishToCard(dish) {
     renderDishVisual(dishArtSvg, dish);
-    dishTag.textContent = dish.tag;
+    dishTag.textContent = dish.slot === "lunch" && dish.tag === "1 Palya Combo"
+      ? "Rotti/Chapati + 1 Palya + Salad"
+      : dish.tag;
     dishTime.textContent = `⏱ ${dish.time}`;
     dishServes.textContent = `🍽 ${dish.serves}`;
     dishName.textContent = dish.name;
@@ -171,7 +173,13 @@
     if (youtubeBtn) youtubeBtn.href = getDishYoutubeUrl(dish);
 
     quickIngredients.innerHTML = "";
-    dish.ingredients.slice(0, 4).forEach((item) => {
+    const previewItems = dish.ingredients.slice(0, 3);
+    if (dish.slot === "lunch") {
+      previewItems.push("Fresh Salad (Cucumber / Onion / Carrot)");
+    } else if (dish.ingredients[3]) {
+      previewItems.push(dish.ingredients[3]);
+    }
+    previewItems.forEach((item) => {
       const chip = document.createElement("span");
       chip.className = "qi-chip";
       chip.textContent = item.split("(")[0].split(",")[0].trim();
@@ -302,7 +310,10 @@
     if (modalYoutubeBtn) modalYoutubeBtn.href = getDishYoutubeUrl(dish);
 
     modalIngredients.innerHTML = "";
-    dish.ingredients.forEach((ing) => {
+    const fullIngredients = dish.slot === "lunch"
+      ? [...dish.ingredients, "Fresh Salad (sliced cucumber, onion, carrot & lemon)"]
+      : dish.ingredients;
+    fullIngredients.forEach((ing) => {
       const li = document.createElement("li");
       li.className = "ing-item";
       const label = document.createElement("label");

@@ -1534,8 +1534,8 @@ window.NK_RECIPES = [
     slot: "lunch",
     art: "kaalu",
     region: "Home Favorite",
-    filters: ["rotti", "kaalu", "rice"],
-    name: "Chapati / Rice & Rajma Masala",
+    filters: ["rotti", "kaalu"],
+    name: "Chapati / Jolada Rotti & Rajma Masala",
     kannada: "ಚಪಾತಿ / ಅನ್ನ ಮತ್ತು ರಾಜ್ಮಾ ಮಸಾಲ",
     time: "25 mins",
     mins: 25,
@@ -1560,7 +1560,7 @@ window.NK_RECIPES = [
     art: "kaalu",
     region: "Home Favorite",
     filters: ["rotti", "kaalu", "spicy"],
-    name: "Chapati / Rice & Chole Masala",
+    name: "Chapati / Jolada Rotti & Chole Masala",
     kannada: "ಚಪಾತಿ / ಅನ್ನ ಮತ್ತು ಚೋಲೆ ಮಸಾಲ",
     time: "25 mins",
     mins: 25,
@@ -1680,58 +1680,8 @@ window.NK_RECIPES = [
     tip: "Making small holes in the center helps steam escape and crisps the thalipeet evenly."
   },
   {
-    id: "rice-toor-sambar",
-    slot: "lunch",
-    art: "kaalu",
-    region: "All North KA",
-    filters: ["rice", "kaalu"],
-    name: "Plain Rice & Toor Dal Sambar",
-    kannada: "ಅನ್ನ ಮತ್ತು ತೊಗರಿಬೇಳೆ ಸಾಂಬಾರ್",
-    time: "25 mins",
-    mins: 25,
-    tag: "Rice + Saar",
-    tagline: "Steaming plain rice with classic home-style toor dal sambar, veggies, tamarind & ghee.",
-    serves: "3-4 servings",
-    ingredients: [
-      "1.5 cups steamed plain rice",
-      "3/4 cup cooked toor dal, 1 onion, 1 tomato, mixed veggies (carrot/radish/brinjal)",
-      "2 tbsp sambar powder, tamarind pulp, jaggery, mustard, hing, curry leaves, ghee & salt"
-    ],
-    steps: [
-      "Boil chopped veggies in tamarind water with turmeric, salt, and sambar powder for 8 mins.",
-      "Add mashed toor dal and a pinch of jaggery; simmer 5 mins.",
-      "Top with mustard-hing-curry leaf tadka and serve over hot plain rice with ghee."
-    ],
-    tip: "A teaspoon of pure ghee on hot rice & sambar elevates the entire meal."
-  },
-  {
-    id: "rice-tomato-saar",
-    slot: "lunch",
-    art: "kaalu",
-    region: "All North KA",
-    filters: ["rice", "quick"],
-    name: "Plain Rice & Tomato Saar",
-    kannada: "ಅನ್ನ ಮತ್ತು ಟೊಮೆಟೊ ಸಾರು",
-    time: "15 mins",
-    mins: 15,
-    tag: "Rice + Saar",
-    tagline: "Tangy, garlicky tomato rasam/saar tempered with cumin-pepper-curry leaves over hot plain rice.",
-    serves: "3 servings",
-    ingredients: [
-      "1.5 cups steamed plain rice",
-      "4 ripe tomatoes (boiled & pureed or mashed), 1 tbsp rasam/saar powder, tamarind pinch, jaggery",
-      "4 crushed garlic cloves, cumin, black pepper, mustard, hing, curry leaves, ghee & coriander"
-    ],
-    steps: [
-      "Simmer mashed tomatoes with 2 cups water, saar powder, tamarind, jaggery, and salt for 6 mins.",
-      "Heat ghee, temper mustard, cumin, crushed garlic, pepper, hing, and curry leaves.",
-      "Pour tadka into boiling tomato saar, garnish with coriander, and serve over hot rice."
-    ],
-    tip: "Ready in 15 mins and soothing when you want a light, tangy rice meal."
-  },
-  {
     id: "rice-moong-saar",
-    slot: "lunch",
+    slot: "dinner",
     art: "kaalu",
     region: "All North KA",
     filters: ["rice", "kaalu"],
@@ -1755,33 +1705,8 @@ window.NK_RECIPES = [
     tip: "High in protein and gentle on the stomach for both kids and elders."
   },
   {
-    id: "rice-majjagi-saar",
-    slot: "lunch",
-    art: "kaalu",
-    region: "All North KA",
-    filters: ["rice", "quick"],
-    name: "Plain Rice & Majjagi Saar",
-    kannada: "ಅನ್ನ ಮತ್ತು ಮಜ್ಜಿಗೆ ಸಾರು",
-    time: "12 mins",
-    mins: 12,
-    tag: "Rice + Saar",
-    tagline: "Cooling, creamy spiced buttermilk saar tempered with ginger, green chilli & curry leaves over rice.",
-    serves: "3 servings",
-    ingredients: [
-      "1.5 cups steamed plain rice",
-      "2 cups whisked sour/fresh buttermilk (majjige), 1 tbsp besan or 2 tbsp ground coconut-chilli paste",
-      "1/2 tsp turmeric, mustard, cumin, fenugreek seeds, hing, ginger, curry leaves & oil"
-    ],
-    steps: [
-      "Whisk buttermilk with besan (or coconut-green chilli paste), turmeric, and salt until lump-free.",
-      "Heat oil, splutter mustard, cumin, methi seeds, ginger, hing, and curry leaves.",
-      "Turn flame to very low, pour buttermilk mix, and warm gently 3-4 mins without boiling. Serve with rice."
-    ],
-    tip: "Never let Majjagi Saar come to a rolling boil — gentle warming prevents curdling."
-  },
-  {
     id: "rice-nuggikai-saar",
-    slot: "lunch",
+    slot: "dinner",
     art: "kaalu",
     region: "All North KA",
     filters: ["rice", "kaalu"],
@@ -1806,7 +1731,7 @@ window.NK_RECIPES = [
   },
   {
     id: "rice-palak-saar",
-    slot: "lunch",
+    slot: "dinner",
     art: "kaalu",
     region: "All North KA",
     filters: ["rice", "kaalu"],
@@ -1831,7 +1756,7 @@ window.NK_RECIPES = [
   },
   {
     id: "rice-shenga-saar",
-    slot: "lunch",
+    slot: "dinner",
     art: "kaalu",
     region: "Vijayapura-Kalaburagi",
     filters: ["rice", "spicy"],
