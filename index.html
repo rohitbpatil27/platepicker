@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlatePicker — North Karnataka Daily Meal Decider | reachforgrowth.in</title>
+  <meta name="description" content="Spin or tap to decide what to cook today in North Karnataka — Vijayapura, Hubballi-Dharwad, Belagavi, Kalaburagi & Bidar everyday home meals + recipes." />
+  <meta property="og:title" content="PlatePicker — What to cook today in North Karnataka" />
+  <meta property="og:description" content="Spin the wheel or tap for today's North Karnataka breakfast, snacks, lunch, or dinner — with step-by-step recipes & timers." />
+  <meta name="theme-color" content="#B84A27" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">🫓</span>
+        <div>
+          <h1 class="brand-title">PlatePicker</h1>
+          <p class="brand-sub">North Karnataka • <a href="https://reachforgrowth.in" target="_blank" rel="noopener">reachforgrowth.in</a></p>
+        </div>
+      </div>
+      <button class="btn-day-plan" id="openDayPlanBtn" type="button">
+        <span>📅</span> Full Day
+      </button>
+    </header>
+
+    <main class="main-content">
+      <p class="context-line" id="contextLine">What should we cook today?</p>
+
+      <!-- 5 Meal Slots -->
+      <nav class="slot-tabs" aria-label="Meal time">
+        <button class="slot-btn" data-slot="morning_snacks">
+          <span class="slot-emoji">☀️</span>
+          <span>Morning Snacks</span>
+        </button>
+        <button class="slot-btn" data-slot="breakfast">
+          <span class="slot-emoji">🍳</span>
+          <span>Breakfast</span>
+        </button>
+        <button class="slot-btn" data-slot="lunch">
+          <span class="slot-emoji">🍛</span>
+          <span>Lunch</span>
+        </button>
+        <button class="slot-btn" data-slot="evening_snacks">
+          <span class="slot-emoji">☕</span>
+          <span>Evening Snacks</span>
+        </button>
+        <button class="slot-btn" data-slot="dinner">
+          <span class="slot-emoji">🌙</span>
+          <span>Dinner</span>
+        </button>
+      </nav>
+
+      <!-- 1-Tap Pantry / Mood Filters -->
+      <div class="filter-bar" aria-label="Quick pantry filters">
+        <button class="filter-chip active" data-filter="all">All Dishes</button>
+        <button class="filter-chip" data-filter="quick">⚡ ≤ 15 mins</button>
+        <button class="filter-chip" data-filter="rotti">🫓 Rotti / Chapati</button>
+        <button class="filter-chip" data-filter="poha">🍿 Mandakki / Poha</button>
+        <button class="filter-chip" data-filter="kaalu">🫘 Kaalu / Dal</button>
+        <button class="filter-chip" data-filter="spicy">🌶️ Chatpata / Spicy</button>
+      </div>
+
+      <!-- Interactive Spin-the-Plate Wheel Panel -->
+      <section class="wheel-panel" id="wheelPanel" hidden>
+        <div class="wheel-header">
+          <div>
+            <h3>Spin the Khanavali Wheel</h3>
+            <p>Can't decide? Let fate pick today's plate!</p>
+          </div>
+          <button class="wheel-close" id="closeWheelBtn" type="button" aria-label="Close wheel">✕</button>
+        </div>
+        <div class="wheel-stage">
+          <div class="wheel-pointer" aria-hidden="true">▼</div>
+          <svg id="wheelSvg" class="wheel-svg" viewBox="0 0 320 320"></svg>
+          <button class="wheel-center-btn" id="spinNowBtn" type="button">SPIN!</button>
+        </div>
+      </section>
+
+      <!-- Today's Single Suggestion Card -->
+      <section class="suggestion-card" id="suggestionCard" aria-live="polite">
+        <div class="dish-art-wrap" id="dishArtWrap">
+          <div id="dishArtSvg"></div>
+          <span class="art-badge-left" id="dishTag">Classic</span>
+          <span class="art-badge-right" id="dishRegion">📍 North KA</span>
+        </div>
+
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="pill pill-time" id="dishTime">⏱ 20 mins</span>
+            <span class="pill pill-serves" id="dishServes">🍽 3 servings</span>
+            <button class="pill pill-wheel-trigger" id="openWheelBtn" type="button">🎰 Spin Wheel</button>
+          </div>
+
+          <div class="dish-heading">
+            <p class="today-label" id="todayLabel">TODAY'S LUNCH PICK</p>
+            <h2 class="dish-title" id="dishName">Jolada Rotti &amp; Badnikai Ennegayi</h2>
+            <p class="dish-kannada" id="dishKannada">ಜೋಳದ ರೊಟ್ಟಿ ಮತ್ತು ಬದನಿಕಾಯಿ ಎಣ್ಣಿಗಾಯಿ</p>
+          </div>
+
+          <p class="dish-tagline" id="dishTagline"></p>
+
+          <div class="quick-ingredients">
+            <span class="qi-label">You'll need:</span>
+            <div class="qi-chips" id="quickIngredients"></div>
+          </div>
+
+          <div class="card-actions">
+            <button class="btn btn-primary" id="seeRecipeBtn" type="button">
+              <span>📖</span> See Recipe
+            </button>
+            <button class="btn btn-secondary" id="suggestAnotherBtn" type="button">
+              <span>🔄</span> Quick Swap
+            </button>
+          </div>
+
+          <div class="share-row">
+            <button class="btn-share" id="shareBtn" type="button">
+              <span>📤</span> Share on WhatsApp / Family
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Made for Bijapur, Hubballi-Dharwad, Belagavi, Kalaburagi &amp; Bidar homes • <a href="https://reachforgrowth.in" target="_blank" rel="noopener">reachforgrowth.in</a></p>
+    </footer>
+  </div>
+
+  <!-- Interactive Recipe Modal (Checkboxes + Live Step Timers) -->
+  <div class="modal-backdrop" id="recipeModal" hidden aria-hidden="true">
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div>
+          <div class="modal-badges">
+            <span class="pill pill-tag" id="modalTag">Classic</span>
+            <span class="pill pill-serves" id="modalRegion">📍 North KA</span>
+          </div>
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <p class="modal-kannada" id="modalKannada"></p>
+        </div>
+        <button class="modal-close" id="closeModalBtn" type="button" aria-label="Close recipe">✕</button>
+      </div>
+
+      <div class="modal-stats">
+        <span id="modalTime"></span>
+        <span>•</span>
+        <span id="modalServes"></span>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-art-wrap" id="modalArtSvg"></div>
+
+        <div class="recipe-section">
+          <h3>Ingredients <span class="hint-inline">(tap to check off)</span></h3>
+          <ul class="ingredients-checklist" id="modalIngredients"></ul>
+        </div>
+
+        <div class="recipe-section">
+          <h3>How to Make</h3>
+          <ol class="steps-list" id="modalSteps"></ol>
+        </div>
+
+        <div class="kitchen-tip" id="modalTipBox">
+          <strong>💡 Kitchen Tip:</strong> <span id="modalTip"></span>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-primary btn-full" id="modalShareBtn" type="button">
+          <span>📤</span> Share This Recipe
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full Day Plan Modal -->
+  <div class="modal-backdrop" id="dayPlanModal" hidden aria-hidden="true">
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="dayPlanTitle">
+      <div class="modal-header">
+        <div>
+          <span class="pill pill-tag">5-Meal Planner</span>
+          <h2 class="modal-title" id="dayPlanTitle">Today's Full North Karnataka Menu</h2>
+        </div>
+        <button class="modal-close" id="closeDayPlanBtn" type="button" aria-label="Close full day plan">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="day-plan-list" id="dayPlanList"></div>
+      </div>
+
+      <div class="modal-footer day-plan-footer">
+        <button class="btn btn-secondary" id="shuffleDayBtn" type="button">🎲 Shuffle Day</button>
+        <button class="btn btn-primary" id="shareDayBtn" type="button">📤 Share Full Day</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="recipes.js"></script>
+  <script src="foodArt.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
