@@ -819,5 +819,382 @@ window.NK_RECIPES = [
       "Add turmeric, salt, 3 cups hot water, and broken wheat. Cover and cook 10 mins until fluffy. Serve with curd."
     ],
     tip: "Makes a super light, diabetic-friendly dinner when paired with plain curd."
+  },
+  // ==========================================
+  // EXPANDED BREAKFAST, LUNCH & DINNER DISHES
+  // ==========================================
+  {
+    id: "avalakki-rotti",
+    slot: "breakfast",
+    art: "rotti",
+    region: "Hubballi-Dharwad",
+    filters: ["quick", "rotti", "poha"],
+    name: "Avalakki Rotti (Poha Masala Rotti)",
+    kannada: "ಅವಲಕ್ಕಿ ರೊಟ್ಟಿ",
+    time: "15 mins",
+    mins: 15,
+    tag: "Instant Rotti",
+    tagline: "Soft soaked poha kneaded with rice flour, ullagaddi, green chillies & cumin, patted crisp on tawa.",
+    serves: "2-3 servings",
+    ingredients: [
+      "1 cup thin or medium avalakki (poha), washed & soaked 5 mins",
+      "1/2 cup rice flour, 1 finely chopped ullagaddi, 2 green chillies, coriander",
+      "1 tsp cumin seeds, salt & oil for roasting"
+    ],
+    steps: [
+      "Mash soaked avalakki and mix with rice flour, ullagaddi, chillies, cumin, coriander, and salt into a soft dough.",
+      "Pat thin circles on a greased sheet or directly on a cool tawa.",
+      "Drizzle oil and roast 3 mins each side until golden and crisp."
+    ],
+    tip: "Serve hot with curd or Shenga Hindi for a 15-minute morning breakfast."
+  },
+  {
+    id: "gojju-avalakki",
+    slot: "breakfast",
+    art: "poha",
+    region: "All North KA",
+    filters: ["quick", "poha", "spicy"],
+    name: "Gojju Avalakki (Huli Avalakki)",
+    kannada: "ಗೊಜ್ಜವಲಕ್ಕಿ (ಹುಳಿ ಅವಲಕ್ಕಿ)",
+    time: "15 mins",
+    mins: 15,
+    tag: "Tangy & Spicy",
+    tagline: "Thick poha soaked in tangy tamarind-jaggery-rasam spice mix and finished with crunchy peanut tadka.",
+    serves: "2-3 servings",
+    ingredients: [
+      "2 cups thick avalakki (poha), rinsed & drained",
+      "2 tbsp tamarind pulp, 1 tbsp jaggery, 1.5 tbsp rasam/sambar powder, turmeric",
+      "Mustard, urad dal, chana dal, peanuts, curry leaves, hing, oil & grated coconut"
+    ],
+    steps: [
+      "Mix tamarind pulp, jaggery, rasam powder, turmeric, and salt with 1/2 cup warm water; soak washed avalakki in it for 8 mins.",
+      "Heat oil, splutter mustard, dals, peanuts, hing, and curry leaves.",
+      "Toss tempered tadka and fresh coconut into the spiced avalakki and serve."
+    ],
+    tip: "Even better after resting 10 mins — flavors soak deep into every flake!"
+  },
+  {
+    id: "girmit-breakfast",
+    slot: "breakfast",
+    art: "girmit",
+    region: "Hubballi-Dharwad-Belagavi",
+    filters: ["quick", "poha", "spicy"],
+    name: "Hubballi Girmit & Mirchi Bhajji",
+    kannada: "ಹುಬ್ಬಳ್ಳಿ ಗಿರ್ಮಿಟ್ ಮತ್ತು ಮಿರ್ಚಿ ಭಜಿ",
+    time: "15 mins",
+    mins: 15,
+    tag: "Weekend Classic",
+    tagline: "Tangy-spicy tamarind-onion-garlic mandakki tossed with putani powder and hot mirchi bhajji.",
+    serves: "2-3 servings",
+    ingredients: [
+      "4 cups crisp mandakki (puffed rice)",
+      "2 tbsp tamarind-jaggery-chilli paste (girmit gojju), 1 finely chopped ullagaddi",
+      "3 tbsp roasted gram (putani) powder, coriander, curry leaves & hot mirchi bhajji"
+    ],
+    steps: [
+      "Heat oil, temper mustard, curry leaves, turmeric, and tamarind-jaggery-chilli gojju for 3 mins until thick.",
+      "Turn off heat, toss in mandakki, chopped ullagaddi, coriander, and putani powder.",
+      "Serve immediately with hot mirchi bhajji on the side."
+    ],
+    tip: "Always add mandakki off the flame so it stays crisp and never turns soggy."
+  },
+  {
+    id: "akki-rotti-sasive",
+    slot: "breakfast",
+    art: "rotti",
+    region: "Belagavi-Dharwad",
+    filters: ["rotti", "quick"],
+    name: "Akki Rotti & Sabsige Soppu",
+    kannada: "ಅಕ್ಕಿ ರೊಟ್ಟಿ ಮತ್ತು ಸಬ್ಸಿಗೆ ಸೊಪ್ಪು",
+    time: "20 mins",
+    mins: 20,
+    tag: "Fragrant & Crisp",
+    tagline: "Rice flour flatbread packed with fresh dill leaves, ullagaddi, cumin, and green chillies.",
+    serves: "3 servings",
+    ingredients: [
+      "1.5 cups rice flour, 1 cup chopped sabsige soppu (dill leaves)",
+      "1 finely chopped ullagaddi, 2 green chillies, 1 tsp cumin, 2 tbsp grated coconut",
+      "Warm water, salt & oil for roasting"
+    ],
+    steps: [
+      "Mix rice flour, dill leaves, ullagaddi, chillies, cumin, coconut, and salt with warm water into a pliable dough.",
+      "Pat thin onto a greased banana leaf or parchment paper with wet fingers.",
+      "Roast on a hot tawa with a tsp of oil for 3 mins per side until crisp-edged."
+    ],
+    tip: "Pairs wonderfully with fresh curd or spicy Shenga Hindi."
+  },
+  {
+    id: "mosaru-avalakki",
+    slot: "breakfast",
+    art: "poha",
+    region: "Vijayapura-Bagalkote",
+    filters: ["quick", "poha"],
+    name: "Mosaru Oggarane & Avalakki",
+    kannada: "ಮೊಸರು ಒಗ್ಗರಣೆ ಅವಲಕ್ಕಿ",
+    time: "10 mins",
+    mins: 10,
+    tag: "10-Min Cooling",
+    tagline: "Soft washed poha folded into creamy curd with a sizzling mustard-curry leaf-green chilli tadka.",
+    serves: "2 servings",
+    ingredients: [
+      "1.5 cups medium avalakki (poha), rinsed & drained",
+      "1.5 cups fresh curd (mosaru), 2 tbsp milk, grated cucumber or carrot",
+      "Mustard, urad dal, green chilli, ginger, curry leaves, hing, oil & salt"
+    ],
+    steps: [
+      "Mix soft avalakki with curd, milk, grated cucumber, and salt.",
+      "Heat 1 tbsp oil, splutter mustard, urad dal, chopped green chilli, ginger, hing, and curry leaves for 2 mins.",
+      "Pour tempering over curd avalakki, garnish with coriander, and serve."
+    ],
+    tip: "A lifesaver on hot North Karnataka mornings — ready in 10 minutes!"
+  },
+  {
+    id: "jolada-rotti-alsande",
+    slot: "lunch",
+    art: "thali",
+    region: "Vijayapura-Bagalkote",
+    filters: ["rotti", "kaalu"],
+    name: "Jolada Rotti & Alsande Kaalu Palya",
+    kannada: "ಜೋಳದ ರೊಟ್ಟಿ ಮತ್ತು ಅಲಸಂದೆ ಕಾಳು ಪಲ್ಯ",
+    time: "25 mins",
+    mins: 25,
+    tag: "1 Palya Combo",
+    tagline: "Hot Jolada Rotti paired with protein-rich cowpea (alsande kaalu) palya in garlic-coconut masala.",
+    serves: "3 servings",
+    ingredients: [
+      "4 Jolada Rottis + 1 cup soaked & boiled alsande kaalu (cowpeas)",
+      "1 ullagaddi, 1 tomato, 5 crushed garlic cloves, 2 tbsp grated dry coconut",
+      "Mustard, cumin, turmeric, Byadagi chilli powder, curry leaves, oil & salt"
+    ],
+    steps: [
+      "Heat oil, temper mustard, cumin, crushed garlic, and curry leaves.",
+      "Saute ullagaddi and tomato 4 mins; add turmeric, chilli powder, and boiled alsande kaalu.",
+      "Simmer 6 mins with dry coconut until semi-dry; serve hot with Jolada Rotti."
+    ],
+    tip: "A splash of tamarind water at the end brightens Alsande Kaalu Palya."
+  },
+  {
+    id: "chapati-avarekai",
+    slot: "lunch",
+    art: "rotti",
+    region: "Dharwad-Belagavi",
+    filters: ["rotti", "kaalu"],
+    name: "Chapati & Avarekai Palya",
+    kannada: "ಚಪಾತಿ ಮತ್ತು ಅವರೆಕಾಯಿ ಪಲ್ಯ",
+    time: "25 mins",
+    mins: 25,
+    tag: "1 Palya Combo",
+    tagline: "Soft wheat chapatis served with one aromatic hyacinth bean (avarekai) stir-fry and coconut.",
+    serves: "3 servings",
+    ingredients: [
+      "6 soft whole wheat chapatis",
+      "2 cups fresh or soaked avarekai (hyacinth beans), 1 ullagaddi, 2 tbsp fresh coconut",
+      "Mustard, cumin, green chilli paste, turmeric, curry leaves, oil & salt"
+    ],
+    steps: [
+      "Heat oil, temper mustard, cumin, curry leaves, and green chilli paste.",
+      "Saute ullagaddi 3 mins, add avarekai, turmeric, salt, and 1/2 cup water; cover and cook 10 mins.",
+      "Finish with fresh grated coconut and coriander; serve hot with chapatis."
+    ],
+    tip: "Adding a pinch of jaggery balances the earthy flavor of avarekai."
+  },
+  {
+    id: "jolada-rotti-harive",
+    slot: "lunch",
+    art: "thali",
+    region: "All North KA",
+    filters: ["rotti", "quick"],
+    name: "Jolada Rotti & Harive Soppina Palya",
+    kannada: "ಜೋಳದ ರೊಟ್ಟಿ ಮತ್ತು ಹರಿವೆ ಸೊಪ್ಪಿನ ಪಲ್ಯ",
+    time: "18 mins",
+    mins: 18,
+    tag: "1 Palya Combo",
+    tagline: "Hot Jolada Rotti with one iron-rich amaranth greens palya tempered with garlic & dry red chillies.",
+    serves: "3 servings",
+    ingredients: [
+      "4 Jolada Rottis + 2 bunches chopped harive soppu (red/green amaranth)",
+      "6 crushed garlic cloves, 2 dry red chillies, 1 ullagaddi",
+      "Mustard, cumin, 2 tbsp soaked moong dal (optional), oil & salt"
+    ],
+    steps: [
+      "Heat oil, fry mustard, cumin, crushed garlic, and broken dry red chillies.",
+      "Saute ullagaddi 2 mins, add chopped harive soppu, moong dal, and salt.",
+      "Cook uncovered 6 mins until tender and dry; serve with Jolada Rotti and curd."
+    ],
+    tip: "Never over-water soppu palya — greens release their own moisture."
+  },
+  {
+    id: "jolada-rotti-capsicum",
+    slot: "lunch",
+    art: "ennegayi",
+    region: "Kalaburagi-Vijayapura",
+    filters: ["rotti", "spicy"],
+    name: "Jolada Rotti & Donne Menasinakai Palya",
+    kannada: "ಜೋಳದ ರೊಟ್ಟಿ ಮತ್ತು ದೊಣ್ಣೆ ಮೆಣಸಿನಕಾಯಿ ಪಲ್ಯ",
+    time: "20 mins",
+    mins: 20,
+    tag: "1 Palya Combo",
+    tagline: "Hot Jolada Rotti paired with one smoky capsicum-peanut-sesame palya in classic North KA style.",
+    serves: "3 servings",
+    ingredients: [
+      "4 Jolada Rottis + 3 diced capsicums (donne menasinakai), 1 ullagaddi",
+      "3 tbsp roasted peanut-sesame powder, 1 tsp besan (gram flour)",
+      "Mustard, cumin, turmeric, Byadagi chilli powder, curry leaves, oil & salt"
+    ],
+    steps: [
+      "Heat oil, temper mustard, cumin, curry leaves, and saute ullagaddi 3 mins.",
+      "Add diced capsicum, turmeric, chilli powder, and salt; saute 5 mins until crisp-tender.",
+      "Sprinkle besan and peanut-sesame powder, toss 3 mins, and serve with Jolada Rotti."
+    ],
+    tip: "Roasting besan with the capsicum coats every piece in a nutty crust."
+  },
+  {
+    id: "jolada-rotti-kattina-saaru",
+    slot: "lunch",
+    art: "kaalu",
+    region: "Belagavi-Dharwad",
+    filters: ["rotti", "kaalu", "spicy"],
+    name: "Jolada Rotti, Kattina Saaru & Kaalu Palya",
+    kannada: "ಜೋಳದ ರೊಟ್ಟಿ, ಕಟ್ಟಿನ ಸಾರು ಮತ್ತು ಕಾಳು ಪಲ್ಯ",
+    time: "30 mins",
+    mins: 30,
+    tag: "1 Palya Combo",
+    tagline: "Traditional Khanavali combo: Jolada Rotti with one spicy kaalu palya and fiery lentil kattina saaru.",
+    serves: "4 servings",
+    ingredients: [
+      "4 Jolada Rottis + 1 cup boiled whole kaalu (chana/moong) for palya",
+      "2 cups lentil stock (kattu) from boiled toor/chana dal",
+      "2 tbsp dry coconut-garlic-Byadagi chilli masala, tamarind, jaggery, curry leaves & oil"
+    ],
+    steps: [
+      "Simmer lentil stock with ground coconut-garlic-chilli masala, tamarind, jaggery, and salt for 8 mins for Kattina Saaru.",
+      "Toss boiled kaalu in a separate tadka of mustard, garlic, curry leaves, and coconut for 4 mins.",
+      "Serve Jolada Rotti with the kaalu palya and hot kattina saaru."
+    ],
+    tip: "Kattina Saaru tastes incredible poured over crumbled Jolada Rotti with ghee."
+  },
+  {
+    id: "chapati-badnikai",
+    slot: "dinner",
+    art: "ennegayi",
+    region: "Vijayapura-Kalaburagi",
+    filters: ["rotti", "spicy"],
+    name: "Chapati & Badnikai Bharit",
+    kannada: "ಚಪಾತಿ ಮತ್ತು ಬದನಿಕಾಯಿ ಭರಿತ",
+    time: "20 mins",
+    mins: 20,
+    tag: "1 Palya Combo",
+    tagline: "Smoky fire-roasted brinjal mash tossed with raw ullagaddi, garlic, coriander & Shenga Hindi + Chapati.",
+    serves: "3 servings",
+    ingredients: [
+      "6 soft chapatis + 2 large brinjals (roasted over flame & mashed)",
+      "1 finely chopped ullagaddi, 4 crushed garlic cloves, 2 green chillies",
+      "2 tbsp Shenga Hindi, mustard, cumin, curry leaves, oil, coriander & salt"
+    ],
+    steps: [
+      "Roast brinjals directly on flame 8 mins until charred and soft; peel and mash.",
+      "Heat oil, temper mustard, cumin, garlic, green chillies, and curry leaves.",
+      "Mix mashed brinjal, raw ullagaddi, Shenga Hindi, salt, and coriander; serve with chapatis."
+    ],
+    tip: "Keeping the ullagaddi slightly crunchy gives authentic Vijayapura Bharit texture!"
+  },
+  {
+    id: "jolada-rotti-hesaru",
+    slot: "dinner",
+    art: "kaalu",
+    region: "All North KA",
+    filters: ["rotti", "kaalu", "quick"],
+    name: "Jolada Rotti & Hesaru Kaalu Palya",
+    kannada: "ಜೋಳದ ರೊಟ್ಟಿ ಮತ್ತು ಹೆಸರು ಕಾಳು ಪಲ್ಯ",
+    time: "18 mins",
+    mins: 18,
+    tag: "1 Palya Combo",
+    tagline: "Light night combo: Jolada Rotti with one easy, protein-packed green moong dal dry palya.",
+    serves: "3 servings",
+    ingredients: [
+      "4 Jolada Rottis + 1 cup boiled whole green moong (hesaru kaalu)",
+      "1 ullagaddi, 2 green chillies, 4 crushed garlic cloves, curry leaves",
+      "Mustard, cumin, turmeric, 2 tbsp grated coconut, oil & salt"
+    ],
+    steps: [
+      "Heat oil, temper mustard, cumin, crushed garlic, green chillies, and curry leaves.",
+      "Saute ullagaddi 3 mins, add turmeric, boiled hesaru kaalu, and salt.",
+      "Cook 5 mins, finish with grated coconut and lemon; serve with Jolada Rotti."
+    ],
+    tip: "Light on digestion at night while giving plenty of plant protein."
+  },
+  {
+    id: "jolada-rotti-heerekai",
+    slot: "dinner",
+    art: "thali",
+    region: "Hubballi-Gadag",
+    filters: ["rotti", "quick"],
+    name: "Jolada Rotti & Heerekai Palya",
+    kannada: "ಜೋಳದ ರೊಟ್ಟಿ ಮತ್ತು ಹೀರೆಕಾಯಿ ಪಲ್ಯ",
+    time: "18 mins",
+    mins: 18,
+    tag: "1 Palya Combo",
+    tagline: "Warm Jolada Rotti paired with one light, comforting ridge gourd & soaked moong dal palya.",
+    serves: "3 servings",
+    ingredients: [
+      "4 Jolada Rottis + 2 tender ridge gourds (heerekai), peeled & diced",
+      "2 tbsp soaked yellow moong dal, 1 ullagaddi, 2 green chillies",
+      "Mustard, cumin, turmeric, curry leaves, 2 tbsp Shenga Hindi, oil & salt"
+    ],
+    steps: [
+      "Heat oil, temper mustard, cumin, green chillies, and curry leaves; saute ullagaddi 2 mins.",
+      "Add diced heerekai, soaked moong dal, turmeric, and salt; cover and cook 7 mins.",
+      "Stir in Shenga Hindi and coriander; serve hot with Jolada Rotti."
+    ],
+    tip: "Don't throw away the ridge gourd peel — roast it with chillies for Heerekai Sippe Chutney!"
+  },
+  {
+    id: "chapati-bhendi",
+    slot: "dinner",
+    art: "thali",
+    region: "All North KA",
+    filters: ["rotti", "quick"],
+    name: "Chapati & Bendikai Dry Palya",
+    kannada: "ಚಪಾತಿ ಮತ್ತು ಬೆಂಡೆಕಾಯಿ ಪಲ್ಯ",
+    time: "18 mins",
+    mins: 18,
+    tag: "1 Palya Combo",
+    tagline: "Soft wheat chapatis with one crisp, non-sticky garlic-peanut okra palya.",
+    serves: "3 servings",
+    ingredients: [
+      "6 wheat chapatis + 250g bendikai (okra), wiped dry & sliced",
+      "1 ullagaddi, 4 crushed garlic cloves, 2 tbsp Shenga Hindi",
+      "Mustard, cumin, turmeric, chilli powder, oil & salt"
+    ],
+    steps: [
+      "Heat oil, temper mustard, cumin, and crushed garlic; saute ullagaddi 2 mins.",
+      "Add sliced bendikai and turmeric; cook uncovered on medium heat 8 mins until crisp.",
+      "Season with chilli powder, salt, and Shenga Hindi; toss 2 mins and serve with chapatis."
+    ],
+    tip: "Always add salt near the end so okra stays crisp and never turns slimy."
+  },
+  {
+    id: "bagara-rice-dal",
+    slot: "dinner",
+    art: "khichdi",
+    region: "Bidar-Kalaburagi",
+    filters: ["kaalu"],
+    name: "Bagara Rice & Dal Fry",
+    kannada: "ಬಗಾರ ರೈಸ್ ಮತ್ತು ದಾಲ್ ಫ್ರೈ",
+    time: "25 mins",
+    mins: 25,
+    tag: "Bidar Special",
+    tagline: "Aromatic whole-spice tempered rice paired with garlicky Bidar-Kalaburagi style toor dal.",
+    serves: "3-4 servings",
+    ingredients: [
+      "1.5 cups rice, whole spices (bay leaf, cloves, cinnamon, shahi jeera), 1 sliced ullagaddi, mint",
+      "3/4 cup cooked toor dal, 1 tomato, 5 garlic cloves, cumin, chilli powder, ghee & oil"
+    ],
+    steps: [
+      "Fry whole spices, sliced ullagaddi, ginger-garlic, and mint in ghee-oil; add washed rice and 3 cups water and cook 12 mins.",
+      "In another pan, temper cumin, garlic, dry chillies, tomato, and spices; pour in cooked dal and simmer 5 mins.",
+      "Serve hot fragrant Bagara Rice with Dal Fry and sliced onion."
+    ],
+    tip: "A beloved Bidar & Kalaburagi comfort dinner when you want rice instead of rotti."
   }
 ];
