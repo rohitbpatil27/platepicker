@@ -226,11 +226,11 @@ a {
   flex-shrink: 0;
 }
 
-/* ---------- 5 Meal Slot Tabs ---------- */
+/* ---------- 3 Meal Slot Tabs ---------- */
 .slot-tabs {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 0.5rem;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6rem;
 }
 
 .slot-btn {
@@ -446,7 +446,7 @@ a {
 
 .dish-art-wrap {
   position: relative;
-  height: 210px;
+  height: 240px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -455,30 +455,47 @@ a {
   overflow: hidden;
 }
 
+.dish-art-wrap::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0%, transparent 35%, rgba(0, 0, 0, 0.45) 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
 #dishArtSvg {
-  width: 190px;
-  height: 190px;
+  width: 100%;
+  height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
-  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.7));
   transition: transform var(--transition-base);
 }
 
 .suggestion-card:hover #dishArtSvg {
-  transform: scale(1.04);
+  transform: scale(1.03);
+}
+
+.dish-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 #dishArtSvg svg,
 .modal-art-wrap svg {
-  width: 100%;
-  height: 100%;
+  width: 190px;
+  height: 190px;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.7));
 }
 
 .art-badge-left,
 .art-badge-right {
   position: absolute;
   top: 0.85rem;
+  z-index: 2;
   font-size: 0.68rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -674,9 +691,12 @@ a {
 }
 
 .share-row {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
 }
 
+.btn-youtube,
 .btn-share {
   width: 100%;
   display: inline-flex;
@@ -684,16 +704,17 @@ a {
   justify-content: center;
   gap: 0.5rem;
   padding: 0.75rem 1rem;
-  font-size: 0.75rem;
+  font-size: 0.74rem;
   font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   background: transparent;
   color: var(--text-muted);
   border: 1px dashed var(--border-primary);
   transition: all var(--transition-fast);
 }
 
+.btn-youtube:hover,
 .btn-share:hover {
   color: var(--text-primary);
   border-color: var(--text-primary);
@@ -823,13 +844,13 @@ a {
 }
 
 .modal-art-wrap {
-  height: 150px;
+  height: 185px;
   display: flex;
   align-items: center;
   justify-content: center;
   background: radial-gradient(circle at center, #161616 0%, #070707 80%);
   border: 1px solid var(--border-secondary);
-  padding: 0.5rem;
+  overflow: hidden;
 }
 
 .recipe-section h3 {
@@ -858,7 +879,7 @@ a {
   gap: 0.45rem;
 }
 
-.ingredient-item {
+.ing-item label {
   display: flex;
   align-items: center;
   gap: 0.75rem;
@@ -871,69 +892,36 @@ a {
   transition: all var(--transition-fast);
 }
 
-.ingredient-item:hover {
+.ing-item label:hover {
   border-color: var(--border-primary);
 }
 
-.ingredient-item.checked {
+.ing-item input[type="checkbox"] {
+  accent-color: #ffffff;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.ing-item input[type="checkbox"]:checked + span {
   color: var(--text-subtle);
   text-decoration: line-through;
-  background: var(--bg-primary);
-}
-
-.ing-box {
-  width: 18px;
-  height: 18px;
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  border: 1px solid var(--border-primary);
-  font-size: 0.72rem;
-  color: var(--bg-primary);
-  background: transparent;
-}
-
-.ingredient-item.checked .ing-box {
-  background: var(--text-primary);
-  border-color: var(--text-primary);
 }
 
 .steps-list {
-  list-style: none;
+  list-style: decimal inside;
   display: flex;
   flex-direction: column;
   gap: 0.65rem;
 }
 
-.step-item {
-  display: flex;
-  gap: 0.85rem;
-  padding: 0.85rem;
-  background: var(--bg-card);
-  border: 1px solid var(--border-secondary);
-}
-
-.step-num {
-  width: 26px;
-  height: 26px;
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  font-family: var(--font-heading);
-  font-size: 0.8rem;
-  font-weight: 700;
-  border: 1px solid var(--border-primary);
-  color: var(--text-primary);
-}
-
-.step-content {
-  flex: 1;
+.steps-list li {
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
-}
-
-.step-text {
+  padding: 0.85rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-secondary);
   font-size: 0.9rem;
   color: var(--text-secondary);
   line-height: 1.55;
@@ -993,7 +981,7 @@ a {
   gap: 0.65rem;
 }
 
-.day-plan-row {
+.day-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1001,15 +989,14 @@ a {
   padding: 0.85rem 1rem;
   background: var(--bg-card);
   border: 1px solid var(--border-secondary);
-  cursor: pointer;
   transition: border-color var(--transition-fast);
 }
 
-.day-plan-row:hover {
+.day-row:hover {
   border-color: var(--border-primary);
 }
 
-.day-plan-slot {
+.day-row-slot {
   font-size: 0.68rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -1018,30 +1005,38 @@ a {
   margin-bottom: 0.2rem;
 }
 
-.day-plan-dish {
+.day-row-name {
   font-family: var(--font-heading);
   font-size: 1rem;
   font-weight: 700;
   color: var(--text-primary);
 }
 
-.day-plan-kn {
-  font-family: var(--font-kn);
-  font-size: 0.8rem;
+.day-row-meta {
+  font-size: 0.78rem;
   color: var(--text-muted);
+  margin-top: 0.15rem;
 }
 
-.day-plan-open {
+.day-row-view {
   font-size: 0.72rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--text-primary);
+  background: transparent;
   border: 1px solid var(--border-primary);
-  padding: 0.35rem 0.65rem;
+  padding: 0.4rem 0.75rem;
   white-space: nowrap;
+  transition: all var(--transition-fast);
 }
 
+.day-row-view:hover {
+  background: var(--text-primary);
+  color: var(--bg-primary);
+}
+
+.modal-footer-split,
 .day-plan-footer {
   display: grid;
   grid-template-columns: 1fr 1.2fr;
@@ -1067,7 +1062,7 @@ a {
   transition: opacity var(--transition-fast), transform var(--transition-fast);
 }
 
-.toast.visible {
+.toast.show {
   opacity: 1;
   transform: translateX(-50%) translateY(0);
 }
@@ -1079,16 +1074,18 @@ a {
   }
 
   .slot-tabs {
-    grid-template-columns: repeat(5, 1fr);
-    gap: 0.35rem;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.45rem;
   }
 
   .slot-btn {
-    padding: 0.55rem 0.25rem;
-    font-size: 0.62rem;
+    padding: 0.6rem 0.35rem;
+    font-size: 0.68rem;
   }
 
   .card-actions,
+  .share-row,
+  .modal-footer-split,
   .day-plan-footer {
     grid-template-columns: 1fr;
   }

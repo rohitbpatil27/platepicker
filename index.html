@@ -35,12 +35,8 @@
     <main class="main-content">
       <p class="context-line" id="contextLine">What should we cook today?</p>
 
-      <!-- 5 Meal Slots -->
+      <!-- 3 Meal Slots -->
       <nav class="slot-tabs" aria-label="Meal time">
-        <button class="slot-btn" data-slot="morning_snacks">
-          <span class="slot-emoji">☀️</span>
-          <span>Morning Snacks</span>
-        </button>
         <button class="slot-btn" data-slot="breakfast">
           <span class="slot-emoji">🍳</span>
           <span>Breakfast</span>
@@ -48,10 +44,6 @@
         <button class="slot-btn" data-slot="lunch">
           <span class="slot-emoji">🍛</span>
           <span>Lunch</span>
-        </button>
-        <button class="slot-btn" data-slot="evening_snacks">
-          <span class="slot-emoji">☕</span>
-          <span>Evening Snacks</span>
         </button>
         <button class="slot-btn" data-slot="dinner">
           <span class="slot-emoji">🌙</span>
@@ -123,8 +115,11 @@
           </div>
 
           <div class="share-row">
+            <a class="btn-youtube" id="youtubeBtn" href="#" target="_blank" rel="noopener">
+              <span>▶</span> Watch Recipe on YouTube
+            </a>
             <button class="btn-share" id="shareBtn" type="button">
-              <span>📤</span> Share on WhatsApp / Family
+              <span>📤</span> Share on WhatsApp
             </button>
           </div>
         </div>
@@ -175,9 +170,12 @@
         </div>
       </div>
 
-      <div class="modal-footer">
-        <button class="btn btn-primary btn-full" id="modalShareBtn" type="button">
-          <span>📤</span> Share This Recipe
+      <div class="modal-footer modal-footer-split">
+        <a class="btn btn-secondary" id="modalYoutubeBtn" href="#" target="_blank" rel="noopener">
+          <span>▶</span> Watch Video
+        </a>
+        <button class="btn btn-primary" id="modalShareBtn" type="button">
+          <span>📤</span> Share Recipe
         </button>
       </div>
     </div>
@@ -188,7 +186,7 @@
     <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="dayPlanTitle">
       <div class="modal-header">
         <div>
-          <span class="pill pill-tag">5-Meal Planner</span>
+          <span class="pill pill-tag">3-Meal Planner</span>
           <h2 class="modal-title" id="dayPlanTitle">Today's Full North Karnataka Menu</h2>
         </div>
         <button class="modal-close" id="closeDayPlanBtn" type="button" aria-label="Close full day plan">✕</button>

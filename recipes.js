@@ -742,7 +742,8 @@ window.NK_RECIPES = [
       "Saute ullagaddi until soft, add turmeric and salt.",
       "Toss in shredded chapati, sprinkle 2 tbsp water, cover and steam 2 mins. Finish with putani powder, coriander, and lemon."
     ],
-    tip: "Tastes amazing with a side of fresh curd!"
+    tip: "Tastes amazing with a side of fresh curd!",
+    youtube: "https://www.youtube.com/watch?v=R1BD7UrnHvw"
   },
   {
     id: "moong-dal-khichdi",

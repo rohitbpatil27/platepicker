@@ -1,9 +1,7 @@
 (() => {
   const SLOT_META = {
-    morning_snacks: { emoji: "☀️", label: "MORNING SNACKS", greeting: "Good morning! Light bite with your tea or coffee?" },
     breakfast:      { emoji: "🍳", label: "BREAKFAST",      greeting: "Morning nasta time! Here's today's Breakfast pick:" },
     lunch:          { emoji: "🍛", label: "LUNCH",          greeting: "Afternoon oota! Here's what to cook for Lunch today:" },
-    evening_snacks: { emoji: "☕", label: "EVENING SNACKS", greeting: "Chai time! Here's a crisp North Karnataka snack:" },
     dinner:         { emoji: "🌙", label: "DINNER",         greeting: "Evening oota! Here's a comforting Dinner idea:" }
   };
 
@@ -37,6 +35,7 @@
 
   const seeRecipeBtn = document.getElementById("seeRecipeBtn");
   const suggestAnotherBtn = document.getElementById("suggestAnotherBtn");
+  const youtubeBtn = document.getElementById("youtubeBtn");
   const shareBtn = document.getElementById("shareBtn");
 
   // Wheel refs
@@ -60,6 +59,7 @@
   const modalSteps = document.getElementById("modalSteps");
   const modalTipBox = document.getElementById("modalTipBox");
   const modalTip = document.getElementById("modalTip");
+  const modalYoutubeBtn = document.getElementById("modalYoutubeBtn");
   const modalShareBtn = document.getElementById("modalShareBtn");
 
   // Day plan modal refs
@@ -73,10 +73,8 @@
 
   function detectSlotByTime() {
     const hour = new Date().getHours();
-    if (hour >= 5 && hour < 8) return "morning_snacks";
-    if (hour >= 8 && hour < 11) return "breakfast";
-    if (hour >= 11 && hour < 16) return "lunch";
-    if (hour >= 16 && hour < 19) return "evening_snacks";
+    if (hour >= 4 && hour < 11) return "breakfast";
+    if (hour >= 11 && hour < 17) return "lunch";
     return "dinner";
   }
 
@@ -147,8 +145,28 @@
     }
   }
 
+  function getDishYoutubeUrl(dish) {
+    if (dish.youtube) return dish.youtube;
+    const query = `${dish.name} North Karnataka recipe`;
+    return `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`;
+  }
+
+  function renderDishVisual(container, dish) {
+    const imgPath = dish.image || `images/${dish.id}.jpg`;
+    container.innerHTML = "";
+    const img = document.createElement("img");
+    img.src = imgPath;
+    img.alt = dish.name;
+    img.className = "dish-photo";
+    img.loading = "lazy";
+    img.onerror = () => {
+      container.innerHTML = window.renderDishArt(dish.art, dish.name);
+    };
+    container.appendChild(img);
+  }
+
   function applyDishToCard(dish) {
-    dishArtSvg.innerHTML = window.renderDishArt(dish.art, dish.name);
+    renderDishVisual(dishArtSvg, dish);
     dishTag.textContent = dish.tag;
     dishRegion.textContent = `📍 ${dish.region}`;
     dishTime.textContent = `⏱ ${dish.time}`;
@@ -156,6 +174,7 @@
     dishName.textContent = dish.name;
     dishKannada.textContent = dish.kannada;
     dishTagline.textContent = dish.tagline;
+    if (youtubeBtn) youtubeBtn.href = getDishYoutubeUrl(dish);
 
     quickIngredients.innerHTML = "";
     dish.ingredients.slice(0, 4).forEach((item) => {
@@ -286,7 +305,8 @@
     modalKannada.textContent = dish.kannada;
     modalTime.textContent = `⏱ ${dish.time}`;
     modalServes.textContent = `🍽 ${dish.serves}`;
-    modalArtSvg.innerHTML = window.renderDishArt(dish.art, dish.name);
+    renderDishVisual(modalArtSvg, dish);
+    if (modalYoutubeBtn) modalYoutubeBtn.href = getDishYoutubeUrl(dish);
 
     modalIngredients.innerHTML = "";
     dish.ingredients.forEach((ing) => {
