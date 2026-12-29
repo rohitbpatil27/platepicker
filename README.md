@@ -1,6 +1,6 @@
 # PlatePicker — North Karnataka Daily Meal Decider
 
-A lightweight, mobile-first web app for **reachforgrowth.in** that helps North Karnataka households (Vijayapura, Hubballi-Dharwad, Belagavi, Kalaburagi, Bidar, Gadag, Koppal & Raichur) decide what to cook every day across **Morning Snacks, Breakfast, Lunch, Evening Snacks, and Dinner**.
+A lightweight, mobile-first web app for **reach4growth.in** that helps North Karnataka households (Vijayapura, Hubballi-Dharwad, Belagavi, Kalaburagi, Bidar, Gadag, Koppal & Raichur) decide what to cook every day across **Morning Snacks, Breakfast, Lunch, Evening Snacks, and Dinner**.
 
 ## Features
 - **5 Time-Aware Meal Slots** with everyday, easy-to-cook Uttara Karnataka home dishes

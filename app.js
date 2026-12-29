@@ -429,7 +429,7 @@
       `Today's ${slotLabel} pick: *${currentDish.name}* (${currentDish.kannada})\n` +
       `📍 ${currentDish.region} | ⏱ ${currentDish.time}\n` +
       `${currentDish.tagline}\n\n` +
-      `Decide yours on reachforgrowth.in`;
+      `Decide yours on reach4growth.in`;
     shareText(text, `PlatePicker — ${currentDish.name}`);
   }
 
@@ -439,7 +439,7 @@
       const d = dayPlan[slot];
       return `${m.emoji} *${m.label}:* ${d.name} (${d.time})`;
     });
-    const text = `📅 *Today's North Karnataka Menu (PlatePicker)*\n\n${lines.join("\n")}\n\nMade on reachforgrowth.in`;
+    const text = `📅 *Today's North Karnataka Menu (PlatePicker)*\n\n${lines.join("\n")}\n\nMade on reach4growth.in`;
     shareText(text, "PlatePicker — Full Day Menu");
   }
 
