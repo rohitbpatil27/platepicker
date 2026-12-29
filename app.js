@@ -24,7 +24,6 @@
   const suggestionCard = document.getElementById("suggestionCard");
   const dishArtSvg = document.getElementById("dishArtSvg");
   const dishTag = document.getElementById("dishTag");
-  const dishRegion = document.getElementById("dishRegion");
   const dishTime = document.getElementById("dishTime");
   const dishServes = document.getElementById("dishServes");
   const todayLabel = document.getElementById("todayLabel");
@@ -49,7 +48,6 @@
   const recipeModal = document.getElementById("recipeModal");
   const closeModalBtn = document.getElementById("closeModalBtn");
   const modalTag = document.getElementById("modalTag");
-  const modalRegion = document.getElementById("modalRegion");
   const modalTitle = document.getElementById("modalTitle");
   const modalKannada = document.getElementById("modalKannada");
   const modalTime = document.getElementById("modalTime");
@@ -115,7 +113,11 @@
 
   function renderSlot(slot, forceNew = false) {
     activeSlot = slot;
-    slotBtns.forEach((btn) => btn.classList.toggle("active", btn.dataset.slot === slot));
+    slotBtns.forEach((btn) => {
+      const isActive = btn.dataset.slot === slot;
+      btn.classList.toggle("active", isActive);
+      btn.setAttribute("aria-pressed", String(isActive));
+    });
 
     const meta = SLOT_META[slot];
     contextLine.textContent = meta.greeting;
@@ -161,7 +163,6 @@
   function applyDishToCard(dish) {
     renderDishVisual(dishArtSvg, dish);
     dishTag.textContent = dish.tag;
-    dishRegion.textContent = `📍 ${dish.region}`;
     dishTime.textContent = `⏱ ${dish.time}`;
     dishServes.textContent = `🍽 ${dish.serves}`;
     dishName.textContent = dish.name;
@@ -293,7 +294,6 @@
     currentDish = dish;
 
     modalTag.textContent = dish.tag;
-    modalRegion.textContent = `📍 ${dish.region}`;
     modalTitle.textContent = dish.name;
     modalKannada.textContent = dish.kannada;
     modalTime.textContent = `⏱ ${dish.time}`;
@@ -305,7 +305,13 @@
     dish.ingredients.forEach((ing) => {
       const li = document.createElement("li");
       li.className = "ing-item";
-      li.innerHTML = `<label><input type="checkbox" /><span>${ing}</span></label>`;
+      const label = document.createElement("label");
+      const checkbox = document.createElement("input");
+      checkbox.type = "checkbox";
+      const span = document.createElement("span");
+      span.textContent = ing;
+      label.append(checkbox, span);
+      li.appendChild(label);
       modalIngredients.appendChild(li);
     });
 
@@ -397,13 +403,18 @@
 
       const row = document.createElement("div");
       row.className = "day-row";
-      row.innerHTML = `
-        <div>
-          <div class="day-row-slot">${meta.emoji} ${meta.label}</div>
-          <div class="day-row-name">${pick.name}</div>
-          <div class="day-row-meta">⏱ ${pick.time} • 📍 ${pick.region}</div>
-        </div>
-      `;
+      const info = document.createElement("div");
+      const slotEl = document.createElement("div");
+      slotEl.className = "day-row-slot";
+      slotEl.textContent = `${meta.emoji} ${meta.label}`;
+      const nameEl = document.createElement("div");
+      nameEl.className = "day-row-name";
+      nameEl.textContent = pick.name;
+      const metaEl = document.createElement("div");
+      metaEl.className = "day-row-meta";
+      metaEl.textContent = `⏱ ${pick.time}`;
+      info.append(slotEl, nameEl, metaEl);
+      row.appendChild(info);
       const viewBtn = document.createElement("button");
       viewBtn.type = "button";
       viewBtn.className = "day-row-view";
@@ -438,11 +449,11 @@
     if (!currentDish) return;
     const slotLabel = SLOT_META[activeSlot].label.toLowerCase();
     const text =
-      `🍽️ *PlatePicker — North Karnataka*\n` +
+      `🍽️ *PlatePicker*\n` +
       `Today's ${slotLabel} pick: *${currentDish.name}* (${currentDish.kannada})\n` +
-      `📍 ${currentDish.region} | ⏱ ${currentDish.time}\n` +
+      `⏱ ${currentDish.time}\n` +
       `${currentDish.tagline}\n\n` +
-      `Decide yours on reach4growth.in`;
+      `Decide yours on platepicker.reach4growth.in`;
     shareText(text, `PlatePicker — ${currentDish.name}`);
   }
 
@@ -470,7 +481,11 @@
   filterBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
       activeFilter = btn.dataset.filter;
-      filterBtns.forEach((b) => b.classList.toggle("active", b === btn));
+      filterBtns.forEach((b) => {
+        const isActive = b === btn;
+        b.classList.toggle("active", isActive);
+        b.setAttribute("aria-pressed", String(isActive));
+      });
       renderSlot(activeSlot, true);
     });
   });
