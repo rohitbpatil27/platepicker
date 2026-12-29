@@ -1197,5 +1197,789 @@ window.NK_RECIPES = [
       "Serve hot fragrant Bagara Rice with Dal Fry and sliced onion."
     ],
     tip: "A beloved Bidar & Kalaburagi comfort dinner when you want rice instead of rotti."
+  },
+  // ==========================================
+  // HOUSEHOLD PERSONAL MENU — BREAKFAST
+  // ==========================================
+  {
+    id: "shavagi-uppit",
+    slot: "breakfast",
+    art: "uppittu",
+    region: "All North KA",
+    filters: ["quick"],
+    name: "Shavagi Uppit (Vermicelli Upma)",
+    kannada: "ಶಾವಿಗೆ ಉಪ್ಪಿಟ್ಟು",
+    time: "15 mins",
+    mins: 15,
+    tag: "15-Min Classic",
+    tagline: "Roasted vermicelli cooked with mustard, curry leaves, ullagaddi, green chillies & grated coconut.",
+    serves: "2-3 servings",
+    ingredients: [
+      "1.5 cups roasted vermicelli (shavagi)",
+      "1 chopped ullagaddi, 2 green chillies, curry leaves, 1/4 cup peas or carrot",
+      "Mustard, chana dal, urad dal, turmeric, 2 tbsp oil, 2.5 cups hot water, lemon & salt"
+    ],
+    steps: [
+      "Heat oil, splutter mustard, chana dal, urad dal, curry leaves, and green chillies; saute ullagaddi & veggies 3 mins.",
+      "Add 2.5 cups hot water, turmeric, and salt; bring to a boil.",
+      "Stir in roasted shavagi, cover on low flame 5 mins until fluffy. Finish with lemon & coriander."
+    ],
+    tip: "Roasting shavagi in 1 tsp ghee beforehand keeps every strand separate and non-sticky."
+  },
+  {
+    id: "chitranna",
+    slot: "breakfast",
+    art: "poha",
+    region: "All North KA",
+    filters: ["quick", "rice"],
+    name: "Chitranna (Lemon / Mango Rice)",
+    kannada: "ಚಿತ್ರಾನ್ನ",
+    time: "12 mins",
+    mins: 12,
+    tag: "12-Min Favorite",
+    tagline: "Fluffy cooked rice tossed in golden turmeric, peanut, curry leaf & fresh lemon tempering.",
+    serves: "2-3 servings",
+    ingredients: [
+      "3 cups cooked cooled rice",
+      "2 tbsp peanuts, 1 tbsp chana & urad dal, 2 green chillies, 1 sliced ullagaddi",
+      "Mustard, curry leaves, 1/2 tsp turmeric, 2 tbsp oil, juice of 1 lemon & salt"
+    ],
+    steps: [
+      "Heat oil, fry peanuts and dals until golden; splutter mustard, green chillies, and curry leaves.",
+      "Saute ullagaddi 2 mins, add turmeric and salt, then turn off heat.",
+      "Fold in cooked rice and fresh lemon juice gently until evenly golden."
+    ],
+    tip: "Great way to use leftover night rice or fresh steamed rice for busy mornings."
+  },
+  {
+    id: "puliogare",
+    slot: "breakfast",
+    art: "poha",
+    region: "All Karnataka",
+    filters: ["quick", "rice", "spicy"],
+    name: "Puliogare (Tamarind Rice)",
+    kannada: "ಪುಳಿಯೋಗರೆ",
+    time: "15 mins",
+    mins: 15,
+    tag: "Tangy & Spicy",
+    tagline: "Tangy tamarind-jaggery-sesame spiced rice loaded with crunchy peanuts and curry leaves.",
+    serves: "3 servings",
+    ingredients: [
+      "3 cups cooked cooled rice",
+      "3 tbsp puliogare gojju (or tamarind pulp + jaggery + Byadagi chilli-coriander-sesame spice)",
+      "3 tbsp peanuts, mustard, chana dal, dry red chillies, curry leaves, hing & sesame oil"
+    ],
+    steps: [
+      "Warm puliogare gojju in 1 tbsp sesame oil for 2 mins until fragrant.",
+      "In a separate tadka, fry peanuts, chana dal, mustard, dry chillies, hing, and curry leaves.",
+      "Mix gojju and tadka gently into cooled rice and let rest 5 mins before serving."
+    ],
+    tip: "Sesame oil gives Puliogare its authentic temple-style aroma."
+  },
+  {
+    id: "vagarni-anna",
+    slot: "breakfast",
+    art: "poha",
+    region: "All North KA",
+    filters: ["quick", "rice"],
+    name: "Vagarni Anna (Tempered Rice)",
+    kannada: "ಒಗ್ಗರಣೆ ಅನ್ನ",
+    time: "10 mins",
+    mins: 10,
+    tag: "10-Min Comfort",
+    tagline: "Simple North KA home tempered rice with garlic, ullagaddi, mustard, turmeric & Shenga Hindi.",
+    serves: "2 servings",
+    ingredients: [
+      "3 cups cooked rice (fresh or leftover)",
+      "1 chopped ullagaddi, 5 crushed garlic cloves, 2 green chillies, curry leaves",
+      "Mustard, cumin, turmeric, 2 tbsp oil, 2 tbsp Shenga Hindi & coriander"
+    ],
+    steps: [
+      "Heat oil, splutter mustard, cumin, crushed garlic, green chillies, and curry leaves.",
+      "Saute ullagaddi until soft, add turmeric and salt.",
+      "Toss in cooked rice on high flame 3 mins; finish with Shenga Hindi and coriander."
+    ],
+    tip: "Tastes best with a spoon of fresh curd or mango pickle on the side."
+  },
+  {
+    id: "sabudana-khichdi",
+    slot: "breakfast",
+    art: "poha",
+    region: "Belagavi-Vijayapura",
+    filters: ["quick"],
+    name: "Sabudana Khichdi",
+    kannada: "ಸಾಬುದಾಣಿ ಖಿಚಡಿ",
+    time: "15 mins",
+    mins: 15,
+    tag: "Light & Filling",
+    tagline: "Pearl-like soaked sago tossed with roasted crushed peanuts, potato cubes, cumin & green chillies.",
+    serves: "2-3 servings",
+    ingredients: [
+      "1.5 cups sabudana (soaked 4-5 hours until soft & dry)",
+      "1/2 cup coarsely crushed roasted peanuts, 1 diced boiled potato",
+      "1 tsp cumin, 2 green chillies, curry leaves, 2 tbsp ghee/oil, sugar pinch, lemon & salt"
+    ],
+    steps: [
+      "Mix drained sabudana with crushed peanuts, salt, and a pinch of sugar.",
+      "Heat ghee/oil, splutter cumin, green chillies, and curry leaves; saute diced potato 2 mins.",
+      "Add sabudana mix, stir gently and cover on low flame 5 mins until pearls turn translucent. Finish with lemon."
+    ],
+    tip: "Soaking sabudana with water just 1/4 inch above the pearls keeps it non-sticky."
+  },
+  {
+    id: "bread-omlet",
+    slot: "breakfast",
+    art: "paddu",
+    region: "All Cities",
+    filters: ["quick", "spicy"],
+    name: "Masala Bread Omelette",
+    kannada: "ಬ್ರೆಡ್ ಆಮ್ಲೆಟ್",
+    time: "10 mins",
+    mins: 10,
+    tag: "10-Min High Protein",
+    tagline: "Crisp toasted bread folded into a spicy onion-chilli-coriander-pepper omelette.",
+    serves: "2 servings",
+    ingredients: [
+      "4 bread slices, 3 eggs",
+      "1 finely chopped ullagaddi, 1 green chilli, chopped coriander, 1/4 cup tomato (optional)",
+      "1/2 tsp turmeric, 1/2 tsp chilli/pepper powder, salt & butter/oil"
+    ],
+    steps: [
+      "Whisk eggs with ullagaddi, green chilli, coriander, turmeric, pepper, and salt.",
+      "Pour onto a buttered tawa, place 2 bread slices on top while wet, and flip after 2 mins.",
+      "Fold edges over bread, toast 2 mins until golden, and serve hot."
+    ],
+    tip: "A sprinkle of chaat masala or Shenga Hindi inside makes it extra tasty!"
+  },
+  {
+    id: "idli-chutney",
+    slot: "breakfast",
+    art: "paddu",
+    region: "All Karnataka",
+    filters: ["quick"],
+    name: "Soft Idli & Chutney / Saaru",
+    kannada: "ಇಡ್ಲಿ ಮತ್ತು ಚಟ್ನಿ / ಸಾರು",
+    time: "15 mins",
+    mins: 15,
+    tag: "Steamed Classic",
+    tagline: "Fluffy steamed idlis served hot with coconut-putani chutney and comforting toor dal saaru.",
+    serves: "3 servings",
+    ingredients: [
+      "Idli batter (fermented)",
+      "For chutney: 1/2 cup fresh coconut, 2 tbsp putani, 2 green chillies, ginger, tamarind, salt",
+      "Tadka: mustard, urad dal, curry leaves & oil"
+    ],
+    steps: [
+      "Pour batter into greased idli plates and steam 10-12 mins until fluffy.",
+      "Grind coconut, putani, green chillies, ginger, tamarind, and salt smooth; add mustard-curry leaf tadka.",
+      "Serve hot idlis with chutney and a drizzle of ghee."
+    ],
+    tip: "Let idlis rest 2 mins after steaming before scooping for clean edges."
+  },
+  {
+    id: "dosa-chutney",
+    slot: "breakfast",
+    art: "rotti",
+    region: "All Karnataka",
+    filters: ["rotti", "quick"],
+    name: "Crispy Dosa & Chutney",
+    kannada: "ದೋಸೆ ಮತ್ತು ಚಟ್ನಿ",
+    time: "15 mins",
+    mins: 15,
+    tag: "Crisp Classic",
+    tagline: "Golden crisp dosa roasted with ghee/oil and served with fresh coconut-putani chutney or potato palya.",
+    serves: "3 servings",
+    ingredients: [
+      "Dosa batter (fermented)",
+      "Oil or ghee for roasting",
+      "Coconut-putani chutney or quick potato-onion palya"
+    ],
+    steps: [
+      "Heat a cast-iron or non-stick tawa, sprinkle water to season, and spread a ladle of batter thin.",
+      "Drizzle ghee/oil around edges and cook 2-3 mins until golden brown and crisp.",
+      "Fold and serve immediately with chutney."
+    ],
+    tip: "Sprinkling a pinch of Shenga Hindi inside the dosa makes a quick North KA masala dosa!"
+  },
+  // ==========================================
+  // HOUSEHOLD PERSONAL MENU — LUNCH (PALYAS, PARATHAS & SAMBARS)
+  // ==========================================
+  {
+    id: "rotti-beans-palya",
+    slot: "lunch",
+    art: "thali",
+    region: "All North KA",
+    filters: ["rotti", "quick"],
+    name: "Chapati / Jolada Rotti & Beans Palya",
+    kannada: "ಚಪಾತಿ / ಜೋಳದ ರೊಟ್ಟಿ ಮತ್ತು ಬೀನ್ಸ್ ಪಲ್ಯ",
+    time: "18 mins",
+    mins: 18,
+    tag: "1 Palya Combo",
+    tagline: "Chapati or Jolada Rotti paired with one crisp French beans stir-fry with garlic, coconut & Shenga Hindi.",
+    serves: "3 servings",
+    ingredients: [
+      "4 Jolada Rottis or 6 Chapatis + 250g finely chopped French beans",
+      "1 ullagaddi, 4 crushed garlic cloves, 2 tbsp grated coconut or Shenga Hindi",
+      "Mustard, cumin, turmeric, chilli powder, curry leaves, oil & salt"
+    ],
+    steps: [
+      "Heat oil, temper mustard, cumin, crushed garlic, and curry leaves; saute ullagaddi 2 mins.",
+      "Add chopped beans, turmeric, salt, and 3 tbsp water; cover and cook 8 mins until tender-crisp.",
+      "Toss with grated coconut or Shenga Hindi and serve with Rotti/Chapati."
+    ],
+    tip: "Cooking beans uncovered for the last 2 mins keeps them bright green."
+  },
+  {
+    id: "rotti-cauliflower-palya",
+    slot: "lunch",
+    art: "thali",
+    region: "All North KA",
+    filters: ["rotti"],
+    name: "Chapati / Jolada Rotti & Cauliflower Palya",
+    kannada: "ಚಪಾತಿ / ಜೋಳದ ರೊಟ್ಟಿ ಮತ್ತು ಹೂಕೋಸು ಪಲ್ಯ",
+    time: "22 mins",
+    mins: 22,
+    tag: "1 Palya Combo",
+    tagline: "Chapati or Jolada Rotti with one spiced gobi-peas dry palya tempered with ginger-garlic & garam masala.",
+    serves: "3 servings",
+    ingredients: [
+      "4 Jolada Rottis or 6 Chapatis + 1 small cauliflower (florets blanched)",
+      "1 ullagaddi, 1 tomato, 1/4 cup green peas, 1 tsp ginger-garlic paste",
+      "Mustard, cumin, turmeric, chilli powder, coriander powder, garam masala, oil & salt"
+    ],
+    steps: [
+      "Heat oil, temper mustard, cumin, and saute ullagaddi & ginger-garlic paste 3 mins.",
+      "Add tomato, turmeric, chilli & coriander powder; cook 3 mins until soft.",
+      "Toss in cauliflower florets, peas, salt, and garam masala; cover and cook 8 mins until tender."
+    ],
+    tip: "Blanching cauliflower florets in warm salted water for 3 mins cleans and softens them fast."
+  },
+  {
+    id: "rotti-cabbage-palya",
+    slot: "lunch",
+    art: "thali",
+    region: "All North KA",
+    filters: ["rotti", "quick"],
+    name: "Chapati / Jolada Rotti & Cabbage Palya",
+    kannada: "ಚಪಾತಿ / ಜೋಳದ ರೊಟ್ಟಿ ಮತ್ತು ಎಲೆಕೋಸು ಪಲ್ಯ",
+    time: "15 mins",
+    mins: 15,
+    tag: "1 Palya Combo",
+    tagline: "15-minute light cabbage & soaked moong dal dry palya paired with Chapati or Jolada Rotti.",
+    serves: "3 servings",
+    ingredients: [
+      "4 Jolada Rottis or 6 Chapatis + 3 cups finely shredded cabbage",
+      "2 tbsp soaked yellow moong dal, 2 green chillies, curry leaves, grated coconut",
+      "Mustard, cumin, urad dal, turmeric, hing, oil & salt"
+    ],
+    steps: [
+      "Heat oil, splutter mustard, cumin, urad dal, green chillies, hing, and curry leaves.",
+      "Add shredded cabbage, soaked moong dal, turmeric, and salt; toss well.",
+      "Cover and cook on medium heat 6 mins; finish with fresh coconut and serve with Rotti/Chapati."
+    ],
+    tip: "No water needed — cabbage steams in its own moisture in 6 minutes."
+  },
+  {
+    id: "rotti-methi-palya",
+    slot: "lunch",
+    art: "thali",
+    region: "All North KA",
+    filters: ["rotti", "quick"],
+    name: "Chapati / Jolada Rotti & Methi Palya",
+    kannada: "ಚಪಾತಿ / ಜೋಳದ ರೊಟ್ಟಿ ಮತ್ತು ಮೆಂತೆ ಪಲ್ಯ",
+    time: "15 mins",
+    mins: 15,
+    tag: "1 Palya Combo",
+    tagline: "Fresh fenugreek (methi) greens sauteed with garlic, moong dal & Shenga Hindi + Rotti/Chapati.",
+    serves: "3 servings",
+    ingredients: [
+      "4 Jolada Rottis or 6 Chapatis + 2 bunches cleaned methi leaves",
+      "6 crushed garlic cloves, 1 ullagaddi, 2 tbsp soaked moong dal, 2 tbsp Shenga Hindi",
+      "Mustard, cumin, chilli powder/green chillies, turmeric, oil & salt"
+    ],
+    steps: [
+      "Heat oil, fry mustard, cumin, and crushed garlic until aromatic; saute ullagaddi 2 mins.",
+      "Add methi leaves, soaked moong dal, turmeric, and salt; cook uncovered 6 mins.",
+      "Stir in Shenga Hindi for nutty richness and serve with Rotti or Chapati."
+    ],
+    tip: "Shenga Hindi cuts methi's slight bitterness and makes it super flavorful."
+  },
+  {
+    id: "rotti-rajgiri-palya",
+    slot: "lunch",
+    art: "thali",
+    region: "All North KA",
+    filters: ["rotti", "quick"],
+    name: "Chapati / Jolada Rotti & Rajgiri Soppu Palya",
+    kannada: "ಚಪಾತಿ / ಜೋಳದ ರೊಟ್ಟಿ ಮತ್ತು ರಾಜಗಿರಿ ಸೊಪ್ಪಿನ ಪಲ್ಯ",
+    time: "15 mins",
+    mins: 15,
+    tag: "1 Palya Combo",
+    tagline: "Nutritious amaranth (rajgiri) greens tempered with garlic, dry chillies & besan/peanut powder.",
+    serves: "3 servings",
+    ingredients: [
+      "4 Jolada Rottis or 6 Chapatis + 2 bunches chopped rajgiri soppu",
+      "5 crushed garlic cloves, 2 dry red chillies, 1 ullagaddi",
+      "Mustard, cumin, 2 tbsp Shenga Hindi or besan, oil & salt"
+    ],
+    steps: [
+      "Heat oil, temper mustard, cumin, crushed garlic, and broken dry red chillies.",
+      "Saute ullagaddi 2 mins, add chopped rajgiri soppu and salt; cook 6 mins until wilted.",
+      "Sprinkle Shenga Hindi, toss 1 min, and serve hot with Rotti/Chapati."
+    ],
+    tip: "Rajgiri is packed with iron and calcium — a North Karnataka staple green."
+  },
+  {
+    id: "chapati-rajma",
+    slot: "lunch",
+    art: "kaalu",
+    region: "Home Favorite",
+    filters: ["rotti", "kaalu", "rice"],
+    name: "Chapati / Rice & Rajma Masala",
+    kannada: "ಚಪಾತಿ / ಅನ್ನ ಮತ್ತು ರಾಜ್ಮಾ ಮಸಾಲ",
+    time: "25 mins",
+    mins: 25,
+    tag: "Pulse Special",
+    tagline: "Creamy slow-simmered kidney beans in onion-tomato-ginger-garlic masala — great with Chapati or Rice.",
+    serves: "3-4 servings",
+    ingredients: [
+      "1 cup rajma (soaked overnight & pressure-cooked soft)",
+      "2 onions, 2 pureed tomatoes, 1 tbsp ginger-garlic paste",
+      "Cumin, bay leaf, turmeric, chilli powder, coriander powder, garam masala, ghee/oil & salt"
+    ],
+    steps: [
+      "Heat ghee/oil, temper cumin and bay leaf; saute onions and ginger-garlic paste 5 mins until golden.",
+      "Add tomato puree and dry spices; cook 5 mins until oil separates.",
+      "Pour in cooked rajma with its broth, mash a few beans for creaminess, and simmer 10 mins."
+    ],
+    tip: "Mashing 1/4 cup of the cooked rajma into the gravy gives a rich restaurant texture."
+  },
+  {
+    id: "chapati-chole",
+    slot: "lunch",
+    art: "kaalu",
+    region: "Home Favorite",
+    filters: ["rotti", "kaalu", "spicy"],
+    name: "Chapati / Rice & Chole Masala",
+    kannada: "ಚಪಾತಿ / ಅನ್ನ ಮತ್ತು ಚೋಲೆ ಮಸಾಲ",
+    time: "25 mins",
+    mins: 25,
+    tag: "Pulse Special",
+    tagline: "Tangy, spiced chickpeas simmered in roasted onion-tomato-chole masala for Chapati or Rice.",
+    serves: "3-4 servings",
+    ingredients: [
+      "1 cup kabuli chana (soaked & pressure-cooked soft)",
+      "2 onions, 2 tomatoes, 1 tbsp ginger-garlic paste, 1 green chilli",
+      "2 tsp chole masala, turmeric, chilli powder, amchur/lemon, oil & coriander"
+    ],
+    steps: [
+      "Heat oil, saute onions and ginger-garlic paste 5 mins until deep golden.",
+      "Add pureed tomatoes, turmeric, chilli powder, and chole masala; cook 5 mins.",
+      "Add cooked chole with water and simmer 10 mins until thick; finish with lemon & coriander."
+    ],
+    tip: "Top with raw onion rings and a squeeze of lemon right before serving."
+  },
+  {
+    id: "methi-paratha-curd",
+    slot: "lunch",
+    art: "rotti",
+    region: "Home Favorite",
+    filters: ["rotti", "quick"],
+    name: "Methi Paratha & Curd",
+    kannada: "ಮೆಂತೆ ಪರೋಟ ಮತ್ತು ಮೊಸರು",
+    time: "20 mins",
+    mins: 20,
+    tag: "Paratha + Curd",
+    tagline: "Flaky whole-wheat parathas kneaded with fresh methi leaves, ajwain & spices, served with cool curd.",
+    serves: "3 servings",
+    ingredients: [
+      "2 cups whole wheat flour, 1.5 cups finely chopped fresh methi",
+      "1/2 tsp ajwain, 1/2 tsp turmeric, 1/2 tsp chilli powder, 2 tbsp curd, salt",
+      "Ghee/oil for roasting + bowl of fresh thick curd & pickle"
+    ],
+    steps: [
+      "Knead wheat flour with chopped methi, ajwain, spices, 2 tbsp curd, and water into a soft dough.",
+      "Roll into medium parathas and roast on a hot tawa with ghee 2-3 mins per side.",
+      "Serve hot with chilled curd and mango pickle."
+    ],
+    tip: "Adding 2 tbsp curd to the dough keeps methi parathas soft for hours."
+  },
+  {
+    id: "aloo-paratha-curd",
+    slot: "lunch",
+    art: "rotti",
+    region: "Home Favorite",
+    filters: ["rotti"],
+    name: "Aloo Paratha & Curd",
+    kannada: "ಆಲೂ ಪರೋಟ ಮತ್ತು ಮೊಸರು",
+    time: "25 mins",
+    mins: 25,
+    tag: "Paratha + Curd",
+    tagline: "Golden stuffed spiced potato parathas served hot with butter, cool curd & pickle.",
+    serves: "3 servings",
+    ingredients: [
+      "2 cups whole wheat dough",
+      "3 boiled mashed potatoes, 2 green chillies, 1/2 tsp jeera, amchur/chaat masala, chilli powder, coriander & salt",
+      "Ghee/butter for roasting + fresh curd"
+    ],
+    steps: [
+      "Mix mashed potatoes with chillies, jeera, amchur, chilli powder, coriander, and salt.",
+      "Stuff spiced potato ball inside wheat dough, roll gently, and roast on hot tawa with ghee 3 mins per side.",
+      "Serve piping hot with butter, cool curd, and pickle."
+    ],
+    tip: "Cool the boiled mashed potatoes completely before stuffing so parathas don't tear."
+  },
+  {
+    id: "paneer-paratha-curd",
+    slot: "lunch",
+    art: "rotti",
+    region: "Home Favorite",
+    filters: ["rotti"],
+    name: "Paneer Paratha & Curd",
+    kannada: "ಪನೀರ್ ಪರೋಟ ಮತ್ತು ಮೊಸರು",
+    time: "20 mins",
+    mins: 20,
+    tag: "Paratha + Curd",
+    tagline: "Protein-rich grated paneer, coriander & ajwain stuffed whole-wheat parathas with fresh curd.",
+    serves: "3 servings",
+    ingredients: [
+      "2 cups whole wheat dough",
+      "200g crumbled/grated fresh paneer, 1 chopped green chilli, coriander, 1/2 tsp jeera, chaat masala & salt",
+      "Ghee for roasting + fresh curd"
+    ],
+    steps: [
+      "Mix grated paneer with green chilli, coriander, jeera, chaat masala, and salt.",
+      "Stuff into rolled wheat dough, seal edges, and roll gently into parathas.",
+      "Roast on hot tawa with ghee until golden brown; serve with cool curd."
+    ],
+    tip: "Do not over-press while rolling so the paneer filling stays evenly distributed."
+  },
+  {
+    id: "thalipeet-lunch",
+    slot: "lunch",
+    art: "rotti",
+    region: "All North KA",
+    filters: ["rotti", "quick"],
+    name: "Thalipeet & Curd",
+    kannada: "ತಾಲಿಪೀಠ್ (ಧಪಾಟಿ) ಮತ್ತು ಮೊಸರು",
+    time: "20 mins",
+    mins: 20,
+    tag: "Paratha + Curd",
+    tagline: "Spiced multigrain jowar-wheat-besan flatbread with ullagaddi & sesame, served with cool curd.",
+    serves: "3 servings",
+    ingredients: [
+      "1 cup jowar flour + 1/2 cup wheat flour + 1/4 cup besan",
+      "1 finely chopped ullagaddi, coriander, 1 tsp sesame, cumin, chilli powder, turmeric & salt",
+      "Oil/ghee for roasting + fresh curd"
+    ],
+    steps: [
+      "Mix flours, ullagaddi, sesame, spices, and warm water into a soft dough.",
+      "Pat into thin circles on a damp cloth or greased sheet, poke 3 steam holes, and transfer to hot tawa.",
+      "Roast with oil/ghee 3 mins per side; serve hot with curd and butter."
+    ],
+    tip: "Making small holes in the center helps steam escape and crisps the thalipeet evenly."
+  },
+  {
+    id: "rice-toor-sambar",
+    slot: "lunch",
+    art: "kaalu",
+    region: "All North KA",
+    filters: ["rice", "kaalu"],
+    name: "Plain Rice & Toor Dal Sambar",
+    kannada: "ಅನ್ನ ಮತ್ತು ತೊಗರಿಬೇಳೆ ಸಾಂಬಾರ್",
+    time: "25 mins",
+    mins: 25,
+    tag: "Rice + Saar",
+    tagline: "Steaming plain rice with classic home-style toor dal sambar, veggies, tamarind & ghee.",
+    serves: "3-4 servings",
+    ingredients: [
+      "1.5 cups steamed plain rice",
+      "3/4 cup cooked toor dal, 1 onion, 1 tomato, mixed veggies (carrot/radish/brinjal)",
+      "2 tbsp sambar powder, tamarind pulp, jaggery, mustard, hing, curry leaves, ghee & salt"
+    ],
+    steps: [
+      "Boil chopped veggies in tamarind water with turmeric, salt, and sambar powder for 8 mins.",
+      "Add mashed toor dal and a pinch of jaggery; simmer 5 mins.",
+      "Top with mustard-hing-curry leaf tadka and serve over hot plain rice with ghee."
+    ],
+    tip: "A teaspoon of pure ghee on hot rice & sambar elevates the entire meal."
+  },
+  {
+    id: "rice-tomato-saar",
+    slot: "lunch",
+    art: "kaalu",
+    region: "All North KA",
+    filters: ["rice", "quick"],
+    name: "Plain Rice & Tomato Saar",
+    kannada: "ಅನ್ನ ಮತ್ತು ಟೊಮೆಟೊ ಸಾರು",
+    time: "15 mins",
+    mins: 15,
+    tag: "Rice + Saar",
+    tagline: "Tangy, garlicky tomato rasam/saar tempered with cumin-pepper-curry leaves over hot plain rice.",
+    serves: "3 servings",
+    ingredients: [
+      "1.5 cups steamed plain rice",
+      "4 ripe tomatoes (boiled & pureed or mashed), 1 tbsp rasam/saar powder, tamarind pinch, jaggery",
+      "4 crushed garlic cloves, cumin, black pepper, mustard, hing, curry leaves, ghee & coriander"
+    ],
+    steps: [
+      "Simmer mashed tomatoes with 2 cups water, saar powder, tamarind, jaggery, and salt for 6 mins.",
+      "Heat ghee, temper mustard, cumin, crushed garlic, pepper, hing, and curry leaves.",
+      "Pour tadka into boiling tomato saar, garnish with coriander, and serve over hot rice."
+    ],
+    tip: "Ready in 15 mins and soothing when you want a light, tangy rice meal."
+  },
+  {
+    id: "rice-moong-saar",
+    slot: "lunch",
+    art: "kaalu",
+    region: "All North KA",
+    filters: ["rice", "kaalu"],
+    name: "Plain Rice & Whole Moong Saar",
+    kannada: "ಅನ್ನ ಮತ್ತು ಹೆಸರುಕಾಳು ಸಾರು",
+    time: "22 mins",
+    mins: 22,
+    tag: "Rice + Saar",
+    tagline: "Wholesome whole green moong simmered in garlic-cumin-coconut saar, served with hot plain rice.",
+    serves: "3 servings",
+    ingredients: [
+      "1.5 cups steamed plain rice",
+      "3/4 cup pressure-cooked whole green moong (with its broth)",
+      "1 tomato, 5 garlic cloves, 1 tsp cumin, 1 tbsp saar/sambar powder, 2 tbsp coconut, curry leaves & ghee"
+    ],
+    steps: [
+      "Heat ghee/oil, temper mustard, cumin, crushed garlic, and curry leaves; saute tomato 3 mins.",
+      "Add saar powder, cooked whole moong with broth, water, and salt; simmer 7 mins.",
+      "Finish with grated coconut and coriander; serve hot over plain rice."
+    ],
+    tip: "High in protein and gentle on the stomach for both kids and elders."
+  },
+  {
+    id: "rice-majjagi-saar",
+    slot: "lunch",
+    art: "kaalu",
+    region: "All North KA",
+    filters: ["rice", "quick"],
+    name: "Plain Rice & Majjagi Saar",
+    kannada: "ಅನ್ನ ಮತ್ತು ಮಜ್ಜಿಗೆ ಸಾರು",
+    time: "12 mins",
+    mins: 12,
+    tag: "Rice + Saar",
+    tagline: "Cooling, creamy spiced buttermilk saar tempered with ginger, green chilli & curry leaves over rice.",
+    serves: "3 servings",
+    ingredients: [
+      "1.5 cups steamed plain rice",
+      "2 cups whisked sour/fresh buttermilk (majjige), 1 tbsp besan or 2 tbsp ground coconut-chilli paste",
+      "1/2 tsp turmeric, mustard, cumin, fenugreek seeds, hing, ginger, curry leaves & oil"
+    ],
+    steps: [
+      "Whisk buttermilk with besan (or coconut-green chilli paste), turmeric, and salt until lump-free.",
+      "Heat oil, splutter mustard, cumin, methi seeds, ginger, hing, and curry leaves.",
+      "Turn flame to very low, pour buttermilk mix, and warm gently 3-4 mins without boiling. Serve with rice."
+    ],
+    tip: "Never let Majjagi Saar come to a rolling boil — gentle warming prevents curdling."
+  },
+  {
+    id: "rice-nuggikai-saar",
+    slot: "lunch",
+    art: "kaalu",
+    region: "All North KA",
+    filters: ["rice", "kaalu"],
+    name: "Plain Rice & Nuggikai Saar",
+    kannada: "ಅನ್ನ ಮತ್ತು ನುಗ್ಗೆಕಾಯಿ ಸಾರು",
+    time: "25 mins",
+    mins: 25,
+    tag: "Rice + Saar",
+    tagline: "Aromatic drumstick (nuggikai) & toor dal sambar over steaming plain rice and ghee.",
+    serves: "3-4 servings",
+    ingredients: [
+      "1.5 cups steamed plain rice",
+      "2 drumsticks (cut into 3-inch pieces), 1/2 cup cooked toor dal, 1 onion, 1 tomato",
+      "2 tbsp sambar powder, tamarind, jaggery, mustard, hing, curry leaves, coconut & oil"
+    ],
+    steps: [
+      "Simmer drumstick pieces in tamarind water, turmeric, salt, and sambar powder for 8-10 mins until tender.",
+      "Add mashed toor dal, tomato, and jaggery; boil 5 mins.",
+      "Finish with mustard-hing-curry leaf tadka and serve hot over plain rice."
+    ],
+    tip: "Drumsticks infuse the entire saar with a signature sweet-savory aroma."
+  },
+  {
+    id: "rice-palak-saar",
+    slot: "lunch",
+    art: "kaalu",
+    region: "All North KA",
+    filters: ["rice", "kaalu"],
+    name: "Plain Rice & Palak Saar",
+    kannada: "ಅನ್ನ ಮತ್ತು ಪಾಲಕ್ ಸಾರು",
+    time: "22 mins",
+    mins: 22,
+    tag: "Rice + Saar",
+    tagline: "Iron-rich spinach & lentil saar finished with sizzling garlic-red chilli ghee tadka over rice.",
+    serves: "3 servings",
+    ingredients: [
+      "1.5 cups steamed plain rice",
+      "2 cups chopped palak, 1/2 cup toor/moong dal, 1 tomato, 1 ullagaddi",
+      "6 chopped garlic cloves, 2 dry red chillies, cumin, turmeric, chilli powder, ghee & salt"
+    ],
+    steps: [
+      "Pressure cook dal, palak, tomato, and turmeric for 3 whistles; mash lightly.",
+      "Heat ghee, fry cumin, garlic, dry red chillies, and onion until crisp-golden.",
+      "Pour sizzling tadka into dal, simmer 4 mins, and serve over hot plain rice."
+    ],
+    tip: "Garlic-ghee tadka makes Palak Saar irresistible with hot rice and happala."
+  },
+  {
+    id: "rice-shenga-saar",
+    slot: "lunch",
+    art: "kaalu",
+    region: "Vijayapura-Kalaburagi",
+    filters: ["rice", "spicy"],
+    name: "Plain Rice & Shenga Saar",
+    kannada: "ಅನ್ನ ಮತ್ತು ಶೇಂಗಾ ಸಾರು",
+    time: "18 mins",
+    mins: 18,
+    tag: "Rice + Saar",
+    tagline: "Authentic North Karnataka roasted peanut, garlic & tamarind gravy (Shenga Saar) over hot plain rice.",
+    serves: "3 servings",
+    ingredients: [
+      "1.5 cups steamed plain rice",
+      "1/2 cup roasted peanuts (ground smooth with 4 garlic cloves, 1 tsp cumin & 2 tbsp tamarind)",
+      "1 tbsp Byadagi chilli powder, jaggery pinch, mustard, curry leaves, hing, oil & salt"
+    ],
+    steps: [
+      "Grind roasted peanuts, garlic, cumin, tamarind, and chilli powder with water into a smooth paste.",
+      "Heat oil, splutter mustard, hing, and curry leaves; pour peanut paste with 2 cups water and salt.",
+      "Simmer 6-8 mins until slightly creamy and glossy; serve hot over plain rice."
+    ],
+    tip: "A true Vijayapura & Kalaburagi pantry savior when you have no dal cooked!"
+  },
+  // ==========================================
+  // HOUSEHOLD PERSONAL MENU — DINNER
+  // ==========================================
+  {
+    id: "dinner-rice-toor-sambar",
+    slot: "dinner",
+    art: "kaalu",
+    region: "All North KA",
+    filters: ["rice", "kaalu"],
+    name: "Rice & Toor Dal Sambar",
+    kannada: "ಅನ್ನ ಮತ್ತು ತೊಗರಿಬೇಳೆ ಸಾಂಬಾರ್",
+    time: "22 mins",
+    mins: 22,
+    tag: "Rice + Saar",
+    tagline: "Comforting warm plain rice with home-style toor dal sambar, ghee, and roasted happala.",
+    serves: "3 servings",
+    ingredients: [
+      "1.5 cups steamed rice, 1/2 cup cooked toor dal",
+      "1 tomato, 1 onion, 1.5 tbsp sambar powder, tamarind, jaggery",
+      "Mustard, cumin, hing, curry leaves, ghee & salt"
+    ],
+    steps: [
+      "Simmer chopped onion, tomato, tamarind water, sambar powder, and salt for 6 mins.",
+      "Stir in mashed toor dal and jaggery; boil 4 mins.",
+      "Top with mustard-hing-curry leaf tadka and serve warm over rice with ghee."
+    ],
+    tip: "Light, comforting night meal especially with roasted happala or sandige."
+  },
+  {
+    id: "dinner-rice-tomato-saar",
+    slot: "dinner",
+    art: "kaalu",
+    region: "All North KA",
+    filters: ["rice", "quick"],
+    name: "Rice & Tomato / Garlic Saar",
+    kannada: "ಅನ್ನ ಮತ್ತು ಟೊಮೆಟೊ ಸಾರು",
+    time: "15 mins",
+    mins: 15,
+    tag: "Rice + Saar",
+    tagline: "Soothing, peppery tomato-garlic saar over steaming rice — quick 15-minute light dinner.",
+    serves: "3 servings",
+    ingredients: [
+      "1.5 cups steamed rice, 4 ripe tomatoes (mashed)",
+      "1 tbsp saar powder, 5 crushed garlic cloves, 1/2 tsp black pepper, cumin",
+      "Mustard, hing, curry leaves, ghee, coriander & salt"
+    ],
+    steps: [
+      "Boil mashed tomatoes with 2 cups water, saar powder, and salt for 5 mins.",
+      "Heat ghee, fry mustard, cumin, crushed garlic, pepper, hing, and curry leaves.",
+      "Pour tadka into boiling saar, garnish with coriander, and serve hot with rice."
+    ],
+    tip: "Great for digestion at night and ready in 15 minutes."
+  },
+  {
+    id: "dinner-rice-majjagi-saar",
+    slot: "dinner",
+    art: "kaalu",
+    region: "All North KA",
+    filters: ["rice", "quick"],
+    name: "Rice & Majjagi Saar",
+    kannada: "ಅನ್ನ ಮತ್ತು ಮಜ್ಜಿಗೆ ಸಾರು",
+    time: "12 mins",
+    mins: 12,
+    tag: "Rice + Saar",
+    tagline: "Light, cooling spiced buttermilk saar over hot rice for a calm, easy dinner.",
+    serves: "3 servings",
+    ingredients: [
+      "1.5 cups steamed rice, 2 cups whisked buttermilk",
+      "1 tbsp besan, turmeric, ginger, 2 green chillies",
+      "Mustard, cumin, hing, curry leaves, oil & salt"
+    ],
+    steps: [
+      "Whisk buttermilk with besan, turmeric, and salt until smooth.",
+      "Temper mustard, cumin, ginger, green chillies, hing, and curry leaves in oil.",
+      "Warm buttermilk mix gently on low flame 3 mins (do not boil) and serve with rice."
+    ],
+    tip: "Pair with crisp potato fry or roasted happala for contrast."
+  },
+  {
+    id: "veg-fried-rice",
+    slot: "dinner",
+    art: "khichdi",
+    region: "Special Rice",
+    filters: ["rice", "quick"],
+    name: "Veg Fried Rice",
+    kannada: "ವೆಜ್ ಫ್ರೈಡ್ ರೈಸ್",
+    time: "18 mins",
+    mins: 18,
+    tag: "Special Rice",
+    tagline: "High-flame wok-tossed rice with crunchy beans, carrot, cabbage, capsicum, garlic & soy-pepper.",
+    serves: "3 servings",
+    ingredients: [
+      "3 cups cooked cooled rice",
+      "1 cup finely chopped mixed veggies (carrot, beans, cabbage, capsicum), 5 chopped garlic cloves",
+      "1 tbsp soy sauce, 1 tsp vinegar, 1/2 tsp black pepper, spring onion, oil & salt"
+    ],
+    steps: [
+      "Heat oil on high flame, stir-fry chopped garlic and mixed veggies 3-4 mins so they stay crunchy.",
+      "Add soy sauce, vinegar, black pepper, and salt.",
+      "Toss in cooled rice on high flame 3 mins until smoky and well coated; garnish with spring onion."
+    ],
+    tip: "Always use cooled, completely dry rice so Fried Rice never turns mushy."
+  },
+  {
+    id: "veg-pulav",
+    slot: "dinner",
+    art: "khichdi",
+    region: "Special Rice",
+    filters: ["rice"],
+    name: "Veg Pulav & Raita",
+    kannada: "ವೆಜ್ ಪುಲಾವ್ ಮತ್ತು ರಾಯತ",
+    time: "25 mins",
+    mins: 25,
+    tag: "Special Rice",
+    tagline: "Fragrant whole-spice & mint-coriander vegetable pulav served with cool onion-cucumber raita.",
+    serves: "3-4 servings",
+    ingredients: [
+      "1.5 cups basmati or sona masoori rice (soaked 15 mins)",
+      "1 cup mixed veggies (peas, carrot, beans, potato), 1 sliced ullagaddi, 1 tomato",
+      "Whole spices (bay leaf, cloves, cardamom, cinnamon), 1 tbsp ginger-garlic-mint-chilli paste, ghee & salt"
+    ],
+    steps: [
+      "Heat ghee/oil, fry whole spices and sliced ullagaddi 3 mins; add ginger-garlic-mint paste and saute 2 mins.",
+      "Add mixed veggies, tomato, and salt; stir 2 mins, then add drained rice and 2.5-3 cups hot water.",
+      "Pressure cook 2 whistles (or cover 12 mins) until fluffy; serve with onion-curd raita."
+    ],
+    tip: "Adding a handful of mint leaves gives Pulav its signature fresh aroma."
   }
 ];
