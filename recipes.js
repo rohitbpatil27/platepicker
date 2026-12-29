@@ -971,7 +971,8 @@ window.NK_RECIPES = [
       "Saute ullagaddi and tomato 4 mins; add turmeric, chilli powder, and boiled alsande kaalu.",
       "Simmer 6 mins with dry coconut until semi-dry; serve hot with Jolada Rotti."
     ],
-    tip: "A splash of tamarind water at the end brightens Alsande Kaalu Palya."
+    tip: "A splash of tamarind water at the end brightens Alsande Kaalu Palya.",
+    youtube: "https://www.youtube.com/watch?v=LMEGLlg0bhc"
   },
   {
     id: "chapati-avarekai",
