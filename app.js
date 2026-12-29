@@ -7,7 +7,7 @@
     dinner:         { emoji: "🌙", label: "DINNER",         greeting: "Evening oota! Here's a comforting Dinner idea:" }
   };
 
-  const WHEEL_COLORS = ["#B84A27", "#D99B26", "#3E6343", "#C45D3B", "#8C3B1E", "#6E5B4F", "#A86E1D"];
+  const WHEEL_COLORS = ["#111111", "#1B1B1B", "#0B0B0B", "#222222", "#151515", "#262626", "#181818"];
   const recipes = window.NK_RECIPES || [];
 
   let activeSlot = detectSlotByTime();
@@ -196,7 +196,7 @@
 
       html += `
         <path d="M${cx},${cy} L${x1},${y1} A${r},${r} 0 ${largeArc},1 ${x2},${y2} Z"
-              fill="${color}" stroke="#FFFFFF" stroke-width="2.5"/>
+              fill="${color}" stroke="#333333" stroke-width="1.5"/>
         <text x="${cx + r * 0.62}" y="${cy + 4}"
               fill="#FFFFFF" font-size="10.5" font-weight="700" text-anchor="middle"
               transform="rotate(${midDeg} ${cx} ${cy})">${shortName}</text>
@@ -241,7 +241,7 @@
     const ctx = canvas.getContext("2d");
     canvas.width = window.innerWidth;
     canvas.height = window.innerHeight;
-    const colors = ["#B84A27", "#D99B26", "#3E6343", "#F3C64F", "#FFFFFF"];
+    const colors = ["#FFFFFF", "#AAAAAA", "#666666", "#F5F5F5", "#4ADE80"];
     const pieces = Array.from({ length: 55 }, () => ({
       x: canvas.width / 2,
       y: canvas.height / 2.6,

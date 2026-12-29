@@ -7,13 +7,15 @@
   <meta name="description" content="Spin or tap to decide what to cook today in North Karnataka — Vijayapura, Hubballi-Dharwad, Belagavi, Kalaburagi & Bidar everyday home meals + recipes." />
   <meta property="og:title" content="PlatePicker — What to cook today in North Karnataka" />
   <meta property="og:description" content="Spin the wheel or tap for today's North Karnataka breakfast, snacks, lunch, or dinner — with step-by-step recipes & timers." />
-  <meta name="theme-color" content="#B84A27" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+Kannada:wght@500;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
   <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
 
   <div class="app-shell">
@@ -208,6 +210,7 @@
 
   <script src="recipes.js"></script>
   <script src="foodArt.js"></script>
+  <script src="hero-canvas.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
